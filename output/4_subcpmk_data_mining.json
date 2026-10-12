@@ -1,0 +1,145 @@
+{
+  "mata_kuliah": "Data Mining",
+  "sub_cpmk": [
+    {
+      "kode": "Sub-CPMK-1",
+      "rumusan": "Menjelaskan konsep dasar penambangan data, tahapan siklus hidup KDD/CRISP-DM, serta karakteristik tipe data dalam organisasi.",
+      "cpmk_terkait": "CPMK-1",
+      "level_bloom": "C2",
+      "indikator": [
+        "Ketepatan menjelaskan definisi dan perbedaan penambangan data dengan basis data transaksional",
+        "Ketepatan menguraikan fase-fase dalam metodologi CRISP-DM dan KDD"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-2",
+      "rumusan": "Menerapkan teknik pembersihan data, penanganan nilai hilang (missing values), dan deteksi pencilan (outliers) pada dataset mentah.",
+      "cpmk_terkait": "CPMK-1",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan menangani missing values dan data terdistorsi menggunakan teknik imputasi yang sesuai",
+        "Kesesuaian penggunaan metode statistika dalam mendeteksi dan mengeliminasi data pencilan"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-3",
+      "rumusan": "Menganalisis hasil transformasi data, penskalaan fitur, dan reduksi dimensionalitas untuk optimalisasi dataset organisasi.",
+      "cpmk_terkait": "CPMK-1",
+      "level_bloom": "C4",
+      "indikator": [
+        "Ketajaman analisis efektivitas reduksi dimensi menggunakan metode seleksi fitur atau PCA",
+        "Ketepatan memilih strategi normalisasi dan standardisasi atribut numerik maupun kategorikal"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-4",
+      "rumusan": "Mengimplementasikan aturan asosiasi menggunakan algoritma Apriori dan FP-Growth pada dataset transaksi.",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C3",
+      "indikator": [
+        "Kebenaran sintaks dan alur program algoritma penambangan pola frekuensi tinggi",
+        "Ketepatan penentuan nilai ambang minimum support, confidence, dan lift ratio"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-5",
+      "rumusan": "Mengimplementasikan algoritma klasifikasi berbasis pohon keputusan (Decision Tree) dan Bayesian (Naïve Bayes) pada dataset terstruktur.",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C3",
+      "indikator": [
+        "Keberhasilan pembentukan model klasifikasi pohon keputusan dan Naïve Bayes",
+        "Ketepatan manipulasi variabel target dan fitur prediktor dalam lingkungan pemrograman data science"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-6",
+      "rumusan": "Mengimplementasikan algoritma klasifikasi berbasis jarak dan margin (K-Nearest Neighbor dan Support Vector Machine) pada dataset multi-kelas.",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C3",
+      "indikator": [
+        "Kesesuaian pemilihan parameter k dan fungsi kernel pada model klasifikasi",
+        "Keberhasilan proses pelatihan serta pengujian model terhadap dataset tabular"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-7",
+      "rumusan": "Mengimplementasikan algoritma klasterisasi berbasis partisi (K-Means) dan hierarki (Hierarchical Clustering) pada data tanpa label.",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan penentuan jumlah klaster optimal menggunakan metode Elbow atau Dendrogram",
+        "Keberhasilan pengelompokan entitas data ke dalam segmen klaster yang homogen"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-8",
+      "rumusan": "Mengimplementasikan teknik ekstraksi fitur dan penambangan data pada dataset semi-terstruktur seperti teks dokumen atau ulasan daring.",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan penerapan tahapan text pre-processing (tokenizing, filtering, stemming)",
+        "Keberhasilan ekstraksi bobot kata menggunakan TF-IDF untuk klasifikasi teks"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-9",
+      "rumusan": "Menguji keandalan model penambangan data menggunakan teknik validasi silang (k-fold cross validation) dan stratifikasi partisi data.",
+      "cpmk_terkait": "CPMK-3",
+      "level_bloom": "C4",
+      "indikator": [
+        "Kebenaran prosedur pembagian dataset latih dan dataset uji",
+        "Ketepatan interpretasi variansi hasil pelatihan model antar-fold validasi silang"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-10",
+      "rumusan": "Mengevaluasi kinerja model klasifikasi dan klasterisasi menggunakan metrik confusion matrix, ROC-AUC, dan silhouette coefficient.",
+      "cpmk_terkait": "CPMK-3",
+      "level_bloom": "C5",
+      "indikator": [
+        "Ketepatan evaluasi metrik akurasi, presisi, recall, dan F1-Score pada kasus data tidak seimbang (imbalanced data)",
+        "Ketajaman penilaian kualitas separasi klaster berdasarkan nilai silhouette coefficient"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-11",
+      "rumusan": "Menganalisis karakteristik permasalahan komputasi berbasis data pada sektor kelautan, perikanan, atau pertanian pedesaan.",
+      "cpmk_terkait": "CPMK-4",
+      "level_bloom": "C4",
+      "indikator": [
+        "Ketepatan identifikasi variabel lingkungan pesisir dan komoditas pedesaan sebagai input penambangan data",
+        "Ketajaman perumusan masalah riil masyarakat lokal yang relevan dengan metode data mining"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-12",
+      "rumusan": "Merancang skema alur pemodelan data mining cerdas yang terintegrasi untuk kasus spesifik wilayah pesisir dan pedesaan.",
+      "cpmk_terkait": "CPMK-4",
+      "level_bloom": "C6",
+      "indikator": [
+        "Kelengkapan diagram alur arsitektur mulai dari akuisisi data wilayah hingga model prediktif",
+        "Kesesuaian justifikasi pemilihan algoritma kecerdasan artifisial terhadap karakteristik data lokal"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-13",
+      "rumusan": "Membangun prototipe model penambangan data cerdas berbasis studi kasus riil wilayah pesisir dan pedesaan.",
+      "cpmk_terkait": "CPMK-4",
+      "level_bloom": "C6",
+      "indikator": [
+        "Keberhasilan kode program dalam memproses dataset riil lokal hingga menghasilkan prediksi/pola",
+        "Kinerja prototipe model yang memenuhi ambang batas toleransi metrik evaluasi"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-14",
+      "rumusan": "Mengembangkan laporan portofolio dan visualisasi pola hasil penambangan data untuk rekomendasi kebijakan sektor pesisir dan pedesaan.",
+      "cpmk_terkait": "CPMK-4",
+      "level_bloom": "C6",
+      "indikator": [
+        "Kualitas visualisasi dasbor atau grafik wawasan pola data yang mudah diinterpretasikan oleh pemangku kepentingan",
+        "Kelengkapan dan kerapian laporan proyek ilmiah sesuai kaidah saintifik serta etika komputasi"
+      ]
+    }
+  ]
+}

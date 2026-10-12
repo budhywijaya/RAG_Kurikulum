@@ -1,0 +1,125 @@
+{
+  "mata_kuliah": "Kecerdasan Buatan (MK12)",
+  "sub_cpmk": [
+    {
+      "kode": "Sub-CPMK-1",
+      "rumusan": "Menjelaskan konsep dasar kecerdasan buatan, agen cerdas, dan lingkungan masalah komputasi.",
+      "cpmk_terkait": "CPMK-1",
+      "level_bloom": "C2",
+      "indikator": [
+        "Ketepatan mendefinisikan karakteristik agen cerdas",
+        "Ketepatan mengklasifikasikan tipe-tipe lingkungan masalah"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-2",
+      "rumusan": "Memformulasikan masalah komputasi ke dalam representasi ruang keadaan (state space).",
+      "cpmk_terkait": "CPMK-1",
+      "level_bloom": "C3",
+      "indikator": [
+        "Kesesuaian pendefinisian initial state, goal state, dan operator transisi",
+        "Ketepatan memetakan masalah dunia nyata ke dalam graf ruang keadaan"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-3",
+      "rumusan": "Menerapkan metode pencarian buta (uninformed search) seperti BFS dan DFS untuk menemukan solusi.",
+      "cpmk_terkait": "CPMK-1",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan langkah penelusuran graf menggunakan BFS dan DFS",
+        "Kebenaran penentuan jalur solusi yang dihasilkan"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-4",
+      "rumusan": "Mengonstruksi representasi pengetahuan menggunakan logika proposisional dan logika predikat.",
+      "cpmk_terkait": "CPMK-1",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan menerjemahkan pernyataan bahasa alami ke dalam sintaksis logika formal",
+        "Keabsahan penarikan kesimpulan menggunakan aturan inferensi"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-5",
+      "rumusan": "Menerapkan algoritma pencarian terbimbing (informed/heuristic search) seperti Greedy Best-First Search dan A*.",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan menghitung nilai fungsi evaluasi f(n) pada setiap node",
+        "Kecepatan dan ketepatan penemuan jalur solusi optimal"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-6",
+      "rumusan": "Menganalisis efektivitas fungsi heuristik yang berbeda dalam menyelesaikan masalah optimasi.",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C4",
+      "indikator": [
+        "Ketajaman analisis perbandingan nilai heuristik yang admissible dan konsisten",
+        "Kejelasan argumentasi pemilihan fungsi heuristik terbaik"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-7",
+      "rumusan": "Menganalisis kinerja algoritma pencarian lokal (Local Search) seperti Hill Climbing dan Simulated Annealing.",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C4",
+      "indikator": [
+        "Ketepatan mengidentifikasi kelemahan local maxima pada Hill Climbing",
+        "Kesesuaian parameter temperatur pada Simulated Annealing untuk menghindari local optima"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-8",
+      "rumusan": "Menganalisis strategi pencarian adversarial menggunakan algoritma Minimax dan Alpha-Beta Pruning.",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C4",
+      "indikator": [
+        "Ketepatan perhitungan nilai utilitas pada pohon keputusan game",
+        "Efisiensi pemangkasan cabang pohon keputusan menggunakan Alpha-Beta Pruning"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-9",
+      "rumusan": "Menjelaskan arsitektur sistem pakar dan mekanisme inferensi (forward dan backward chaining).",
+      "cpmk_terkait": "CPMK-3",
+      "level_bloom": "C2",
+      "indikator": [
+        "Ketepatan membedakan komponen basis pengetahuan dan mesin inferensi",
+        "Kesesuaian alur penalaran forward dan backward chaining"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-10",
+      "rumusan": "Menerapkan konsep himpunan fuzzy, fungsi keanggotaan, dan aturan fuzzy (fuzzy rules).",
+      "cpmk_terkait": "CPMK-3",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan menghitung derajat keanggotaan variabel input",
+        "Kebenaran pembentukan aturan implikasi fuzzy"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-11",
+      "rumusan": "Mengimplementasikan metode logika fuzzy (Mamdani atau Sugeno) untuk menyelesaikan masalah penentuan kelayakan wilayah tangkap nelayan pesisir.",
+      "cpmk_terkait": "CPMK-3",
+      "level_bloom": "C3",
+      "indikator": [
+        "Kesesuaian tahapan fuzzifikasi, inferensi, dan defuzzifikasi",
+        "Ketepatan hasil keputusan kelayakan berdasarkan parameter pesisir"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-12",
+      "rumusan": "Mengimplementasikan sistem pakar berbasis aturan untuk mendiagnosis penyakit tanaman pertanian di pedesaan.",
+      "cpmk_terkait": "CPMK-3",
+      "level_bloom": "C3",
+      "indikator": [
+        "Kelengkapan representasi aturan diagnosis penyakit tanaman",
+        "Kesesuaian solusi penanganan yang dihasilkan oleh sistem pakar"
+      ]
+    }
+  ]
+}

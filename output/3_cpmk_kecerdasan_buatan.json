@@ -1,0 +1,33 @@
+{
+  "mata_kuliah": "Kecerdasan Buatan (MK12)",
+  "cpmk": [
+    {
+      "kode": "CPMK-1",
+      "rumusan": "Menerapkan konsep dasar sistem cerdas, pencarian ruang keadaan, dan representasi pengetahuan untuk memecahkan masalah komputasi.",
+      "cpl_terkait": [
+        "CPL03"
+      ],
+      "level_bloom": "C3",
+      "kata_kerja": "Menerapkan"
+    },
+    {
+      "kode": "CPMK-2",
+      "rumusan": "Menganalisis kinerja berbagai algoritma pencarian (heuristic search) dan penalaran logika dalam menyelesaikan masalah optimasi.",
+      "cpl_terkait": [
+        "CPL03"
+      ],
+      "level_bloom": "C4",
+      "kata_kerja": "Menganalisis"
+    },
+    {
+      "kode": "CPMK-3",
+      "rumusan": "Mengimplementasikan metode kecerdasan buatan (seperti sistem pakar atau logika fuzzy) untuk menyelesaikan permasalahan spesifik di wilayah pesisir dan pedesaan.",
+      "cpl_terkait": [
+        "CPL08"
+      ],
+      "level_bloom": "C3",
+      "kata_kerja": "Mengimplementasikan"
+    }
+  ],
+  "catatan_revisi": "Revisi dilakukan untuk menyelaraskan rumusan CPMK dengan draf kurikulum OBE UHO 2026. Rumusan CPMK kini menggunakan kata kerja operasional yang terukur (C3 dan C4) menggantikan kata kerja tidak terukur seperti 'memahami' pada kurikulum 2022, serta secara eksplisit mengintegrasikan konteks wilayah pesisir dan pedesaan sesuai dengan CPL08."
+}

@@ -1,0 +1,835 @@
+{
+  "pemetaan": [
+    {
+      "mata_kuliah": "Etika dan Profesi",
+      "sks": 2,
+      "semester": 3,
+      "cpl_dibebankan": [
+        "CPL02",
+        "CPL06"
+      ],
+      "bahan_kajian": [
+        "BK01",
+        "BK21"
+      ],
+      "alasan": "Membahas etika profesi komputasi, regulasi teknologi informasi, serta keterampilan komunikasi dan kepatuhan kode etik."
+    },
+    {
+      "mata_kuliah": "Teknologi Informasi",
+      "sks": 2,
+      "semester": 1,
+      "cpl_dibebankan": [
+        "CPL02",
+        "CPL03"
+      ],
+      "bahan_kajian": [
+        "BK01",
+        "BK15"
+      ],
+      "alasan": "Memberikan pemahaman fundamental cara kerja teknologi informasi dan kesadaran dampak sosial serta profesionalisme."
+    },
+    {
+      "mata_kuliah": "Manajemen Proyek Teknologi Informasi",
+      "sks": 3,
+      "semester": 5,
+      "cpl_dibebankan": [
+        "CPL02",
+        "CPL04",
+        "CPL06"
+      ],
+      "bahan_kajian": [
+        "BK03",
+        "BK21"
+      ],
+      "alasan": "Fokus pada tata kelola proyek perangkat lunak/TI, kepemimpinan tim, komunikasi pemangku kepentingan, dan pemecahan masalah organisasi."
+    },
+    {
+      "mata_kuliah": "Proyek Perangkat Lunak",
+      "sks": 3,
+      "semester": 6,
+      "cpl_dibebankan": [
+        "CPL04",
+        "CPL05",
+        "CPL06",
+        "CPL10"
+      ],
+      "bahan_kajian": [
+        "BK03",
+        "BK10",
+        "BK19"
+      ],
+      "alasan": "Merupakan mata kuliah berbasis proyek tim dalam membangun aplikasi multiplatform nyata untuk kebutuhan spesifik lokal."
+    },
+    {
+      "mata_kuliah": "Struktur Data",
+      "sks": 4,
+      "semester": 2,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL05"
+      ],
+      "bahan_kajian": [
+        "BK12",
+        "BK14"
+      ],
+      "alasan": "Membekali mahasiswa dengan kemampuan menganalisis representasi data dalam memori dan algoritma manipulasi data dasar."
+    },
+    {
+      "mata_kuliah": "Algoritma Pemrograman",
+      "sks": 4,
+      "semester": 1,
+      "cpl_dibebankan": [
+        "CPL03"
+      ],
+      "bahan_kajian": [
+        "BK12",
+        "BK14"
+      ],
+      "alasan": "Dasar pembentukan logika pemrograman prosedural dan implementasi algoritma dasar pemecahan masalah."
+    },
+    {
+      "mata_kuliah": "Keamanan Data dan Informasi",
+      "sks": 3,
+      "semester": 6,
+      "cpl_dibebankan": [
+        "CPL02",
+        "CPL03",
+        "CPL04"
+      ],
+      "bahan_kajian": [
+        "BK02"
+      ],
+      "alasan": "Mempelajari prinsip keamanan siber, analisis kerentanan sistem, dan mitigasi risiko informasi secara profesional."
+    },
+    {
+      "mata_kuliah": "Rekayasa Perangkat Lunak",
+      "sks": 3,
+      "semester": 3,
+      "cpl_dibebankan": [
+        "CPL04",
+        "CPL05",
+        "CPL06"
+      ],
+      "bahan_kajian": [
+        "BK05",
+        "BK10"
+      ],
+      "alasan": "Membahas metodologi siklus hidup pengembangan perangkat lunak (SDLC), analisis kebutuhan, dan kerja tim rancang bangun."
+    },
+    {
+      "mata_kuliah": "Analisis dan Desain Perangkat Lunak",
+      "sks": 3,
+      "semester": 4,
+      "cpl_dibebankan": [
+        "CPL04",
+        "CPL05"
+      ],
+      "bahan_kajian": [
+        "BK10"
+      ],
+      "alasan": "Fokus pada perancangan arsitektur perangkat lunak berbasis objek dan pemodelan sistem menggunakan UML."
+    },
+    {
+      "mata_kuliah": "Pengenalan Pemrograman",
+      "sks": 3,
+      "semester": 2,
+      "cpl_dibebankan": [
+        "CPL03"
+      ],
+      "bahan_kajian": [
+        "BK13",
+        "BK14"
+      ],
+      "alasan": "Penguatan keterampilan sintaksis dan semantik bahasa pemrograman tingkat tinggi untuk komputasi sederhana."
+    },
+    {
+      "mata_kuliah": "Pembelajaran Mesin",
+      "sks": 3,
+      "semester": 4,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL08"
+      ],
+      "bahan_kajian": [
+        "BK18",
+        "BK20"
+      ],
+      "alasan": "Mempelajari model prediktif dan klasifikasi cerdas untuk pemecahan masalah data di wilayah pesisir dan pedesaan."
+    },
+    {
+      "mata_kuliah": "Kecerdasan Buatan",
+      "sks": 3,
+      "semester": 3,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL08"
+      ],
+      "bahan_kajian": [
+        "BK18"
+      ],
+      "alasan": "Fondasi representasi pengetahuan, pencarian ruang keadaan, dan penalaran logis dalam sistem agen cerdas."
+    },
+    {
+      "mata_kuliah": "Jaringan Komputer",
+      "sks": 4,
+      "semester": 4,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL05"
+      ],
+      "bahan_kajian": [
+        "BK08"
+      ],
+      "alasan": "Membahas konsep protokol transmisi, routing, model TCP/IP, dan arsitektur komunikasi data antarsimpul."
+    },
+    {
+      "mata_kuliah": "Pemrograman Berorientasi Objek",
+      "sks": 3,
+      "semester": 4,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL05",
+        "CPL10"
+      ],
+      "bahan_kajian": [
+        "BK13",
+        "BK14"
+      ],
+      "alasan": "Menerapkan paradigma enkapsulasi, pewarisan, dan polimorfisme untuk perancangan aplikasi modular."
+    },
+    {
+      "mata_kuliah": "Agama",
+      "sks": 2,
+      "semester": 1,
+      "cpl_dibebankan": [
+        "CPL01"
+      ],
+      "bahan_kajian": [
+        "BK21"
+      ],
+      "alasan": "Pembinaan internalisasi nilai spiritual, moralitas, dan ketakwaan kepada Tuhan Yang Maha Esa."
+    },
+    {
+      "mata_kuliah": "Pancasila",
+      "sks": 2,
+      "semester": 1,
+      "cpl_dibebankan": [
+        "CPL01"
+      ],
+      "bahan_kajian": [
+        "BK01",
+        "BK21"
+      ],
+      "alasan": "Penanaman ideologi negara, kesadaran kebangsaan, dan etika berbangsa dan bernegara."
+    },
+    {
+      "mata_kuliah": "Kewarganegaraan",
+      "sks": 2,
+      "semester": 2,
+      "cpl_dibebankan": [
+        "CPL01",
+        "CPL02"
+      ],
+      "bahan_kajian": [
+        "BK01",
+        "BK21"
+      ],
+      "alasan": "Menumbuhkan kesadaran hak dan kewajiban warga negara, hukum, serta integritas sosial bermasyarakat."
+    },
+    {
+      "mata_kuliah": "Bahasa Indonesia",
+      "sks": 2,
+      "semester": 1,
+      "cpl_dibebankan": [
+        "CPL06",
+        "CPL07"
+      ],
+      "bahan_kajian": [
+        "BK21",
+        "BK22"
+      ],
+      "alasan": "Pelatihan tata bahasa baku, penyusunan struktur karya tulis ilmiah, dan kemahiran komunikasi akademik."
+    },
+    {
+      "mata_kuliah": "Organisasi dan Arsitektur Komputer",
+      "sks": 3,
+      "semester": 3,
+      "cpl_dibebankan": [
+        "CPL03"
+      ],
+      "bahan_kajian": [
+        "BK15",
+        "BK16"
+      ],
+      "alasan": "Menganalisis struktur instruksi mesin, hierarki memori, register, dan alur pemrosesan data perangkat keras."
+    },
+    {
+      "mata_kuliah": "Komputasi Paralel dan Terdistribusi",
+      "sks": 3,
+      "semester": 5,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL05"
+      ],
+      "bahan_kajian": [
+        "BK07"
+      ],
+      "alasan": "Merancang dan mengeksekusi program multi-threaded serta arsitektur komputasi terdistribusi berkinerja tinggi."
+    },
+    {
+      "mata_kuliah": "Matematika Diskrit",
+      "sks": 3,
+      "semester": 2,
+      "cpl_dibebankan": [
+        "CPL03"
+      ],
+      "bahan_kajian": [
+        "BK20"
+      ],
+      "alasan": "Membahas teori graf, kombinatorika, relasi, dan fungsi yang mendasari analisis algoritma komputasi."
+    },
+    {
+      "mata_kuliah": "Aljabar Linier",
+      "sks": 3,
+      "semester": 3,
+      "cpl_dibebankan": [
+        "CPL03"
+      ],
+      "bahan_kajian": [
+        "BK20"
+      ],
+      "alasan": "Mendasari pemahaman transformasi matriks, ruang vektor, dan optimasi untuk sains data serta grafika."
+    },
+    {
+      "mata_kuliah": "Kalkulus",
+      "sks": 3,
+      "semester": 1,
+      "cpl_dibebankan": [
+        "CPL03"
+      ],
+      "bahan_kajian": [
+        "BK20"
+      ],
+      "alasan": "Memberikan pemahaman diferensial dan integral untuk pemodelan matematis fungsi komputasi."
+    },
+    {
+      "mata_kuliah": "Human-Computer Interaction",
+      "sks": 3,
+      "semester": 4,
+      "cpl_dibebankan": [
+        "CPL05",
+        "CPL09"
+      ],
+      "bahan_kajian": [
+        "BK04",
+        "BK09"
+      ],
+      "alasan": "Mengevaluasi prinsip usabilitas, ergonomi visual, dan perancangan antarmuka aplikasi interaktif pengguna."
+    },
+    {
+      "mata_kuliah": "Sistem Operasi",
+      "sks": 3,
+      "semester": 4,
+      "cpl_dibebankan": [
+        "CPL03"
+      ],
+      "bahan_kajian": [
+        "BK11",
+        "BK15"
+      ],
+      "alasan": "Menganalisis manajemen memori, penjadwalan proses, konkurensi, dan sistem berkas pada komputer modern."
+    },
+    {
+      "mata_kuliah": "Basis Data",
+      "sks": 3,
+      "semester": 3,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL05"
+      ],
+      "bahan_kajian": [
+        "BK06"
+      ],
+      "alasan": "Merancang skema relasional, normalisasi, dan manipulasi data terstruktur menggunakan SQL."
+    },
+    {
+      "mata_kuliah": "Statistika",
+      "sks": 3,
+      "semester": 2,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL07"
+      ],
+      "bahan_kajian": [
+        "BK20",
+        "BK22"
+      ],
+      "alasan": "Metode inferensi data, probabilitas, dan analisis uji hipotesis untuk riset dan komputasi cerdas."
+    },
+    {
+      "mata_kuliah": "Logika Matematika",
+      "sks": 3,
+      "semester": 2,
+      "cpl_dibebankan": [
+        "CPL03"
+      ],
+      "bahan_kajian": [
+        "BK20"
+      ],
+      "alasan": "Membahas logika proposisional dan predikat sebagai dasar penalaran pembuktian formal dan algoritma."
+    },
+    {
+      "mata_kuliah": "Cloud Computing",
+      "sks": 3,
+      "semester": 6,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL05"
+      ],
+      "bahan_kajian": [
+        "BK07",
+        "BK19"
+      ],
+      "alasan": "Merancang dan menggelar layanan infrastruktur, platform, serta aplikasi komputasi awan tervirtualisasi."
+    },
+    {
+      "mata_kuliah": "Pemrograman Berbasis Platform",
+      "sks": 4,
+      "semester": 4,
+      "cpl_dibebankan": [
+        "CPL05",
+        "CPL09",
+        "CPL10"
+      ],
+      "bahan_kajian": [
+        "BK10",
+        "BK19"
+      ],
+      "alasan": "Membangun aplikasi multiplatform (web dan mobile) dengan mempertimbangkan kenyamanan interaksi pengguna."
+    },
+    {
+      "mata_kuliah": "Kompleksitas Algoritma",
+      "sks": 3,
+      "semester": 3,
+      "cpl_dibebankan": [
+        "CPL03"
+      ],
+      "bahan_kajian": [
+        "BK12"
+      ],
+      "alasan": "Menganalisis efisiensi algoritma secara asimtotik (Big-O) dan klasifikasi kompleksitas komputasional P vs NP."
+    },
+    {
+      "mata_kuliah": "Kerja Praktek / Magang",
+      "sks": 3,
+      "semester": 5,
+      "cpl_dibebankan": [
+        "CPL02",
+        "CPL04",
+        "CPL06"
+      ],
+      "bahan_kajian": [
+        "BK01",
+        "BK03",
+        "BK21"
+      ],
+      "alasan": "Penerapan kompetensi komputasi, etika kerja profesional, dan kolaborasi dalam lingkungan industri."
+    },
+    {
+      "mata_kuliah": "Big Data",
+      "sks": 3,
+      "semester": 5,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL05",
+        "CPL08"
+      ],
+      "bahan_kajian": [
+        "BK06",
+        "BK07"
+      ],
+      "alasan": "Mengelola dan mengolah volume data berskala besar untuk analisis kebutuhan spasial pesisir dan pedesaan."
+    },
+    {
+      "mata_kuliah": "Tugas Akhir",
+      "sks": 6,
+      "semester": 8,
+      "cpl_dibebankan": [
+        "CPL02",
+        "CPL04",
+        "CPL07",
+        "CPL10"
+      ],
+      "bahan_kajian": [
+        "BK10",
+        "BK21",
+        "BK22"
+      ],
+      "alasan": "Karya komprehensif mandiri dalam memecahkan masalah komputasi nyata serta diseminasi dalam karya saintifik."
+    },
+    {
+      "mata_kuliah": "Internet of Things",
+      "sks": 3,
+      "semester": 5,
+      "cpl_dibebankan": [
+        "CPL05",
+        "CPL08",
+        "CPL10"
+      ],
+      "bahan_kajian": [
+        "BK08",
+        "BK19"
+      ],
+      "alasan": "Mengembangkan perangkat cerdas tertanam dengan sensor untuk monitoring lingkungan pesisir dan pedesaan."
+    },
+    {
+      "mata_kuliah": "Pengolahan Citra Digital",
+      "sks": 3,
+      "semester": 5,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL08"
+      ],
+      "bahan_kajian": [
+        "BK17",
+        "BK18"
+      ],
+      "alasan": "Memanipulasi dan mengekstraksi informasi citra satelit atau kelautan melalui filter digital dan segmentasi."
+    },
+    {
+      "mata_kuliah": "Tata Tulis Ilmiah (Metodologi Penelitian)",
+      "sks": 3,
+      "semester": 6,
+      "cpl_dibebankan": [
+        "CPL02",
+        "CPL06",
+        "CPL07"
+      ],
+      "bahan_kajian": [
+        "BK01",
+        "BK22"
+      ],
+      "alasan": "Menyusun proposal dan manuskrip publikasi ilmiah dengan kaidah integritas akademik yang ketat."
+    },
+    {
+      "mata_kuliah": "Bahasa Inggris",
+      "sks": 2,
+      "semester": 1,
+      "cpl_dibebankan": [
+        "CPL06"
+      ],
+      "bahan_kajian": [
+        "BK21"
+      ],
+      "alasan": "Mengasah kemampuan komunikasi lisan dan membaca literatur teknologi informasi berbahasa internasional."
+    },
+    {
+      "mata_kuliah": "Kewirausahaan",
+      "sks": 2,
+      "semester": 2,
+      "cpl_dibebankan": [
+        "CPL04",
+        "CPL06"
+      ],
+      "bahan_kajian": [
+        "BK03",
+        "BK21"
+      ],
+      "alasan": "Merancang model bisnis berbasis teknologi informasi (technopreneurship) dan komunikasi presentasi bisnis."
+    },
+    {
+      "mata_kuliah": "Wawasan Kemaritiman",
+      "sks": 3,
+      "semester": 3,
+      "cpl_dibebankan": [
+        "CPL01",
+        "CPL08",
+        "CPL10"
+      ],
+      "bahan_kajian": [
+        "BK01",
+        "BK21"
+      ],
+      "alasan": "Menginternalisasi wawasan potensi maritim lokal UHO sebagai konteks aplikasi komputasi pesisir."
+    },
+    {
+      "mata_kuliah": "KKN",
+      "sks": 4,
+      "semester": 6,
+      "cpl_dibebankan": [
+        "CPL01",
+        "CPL02",
+        "CPL06"
+      ],
+      "bahan_kajian": [
+        "BK01",
+        "BK21"
+      ],
+      "alasan": "Pengabdian masyarakat dengan menerapkan kepedulian sosial, etika bermasyarakat, dan kerja kelompok lapangan."
+    },
+    {
+      "mata_kuliah": "Fisika Dasar",
+      "sks": 3,
+      "semester": 1,
+      "cpl_dibebankan": [
+        "CPL03"
+      ],
+      "bahan_kajian": [
+        "BK20"
+      ],
+      "alasan": "Mendasari pemahaman fenomena fisik sinyal, kelistrikan semikonduktor, dan mekanika logika sistem."
+    },
+    {
+      "mata_kuliah": "Data Science",
+      "sks": 3,
+      "semester": 5,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL08"
+      ],
+      "bahan_kajian": [
+        "BK06",
+        "BK18",
+        "BK20"
+      ],
+      "alasan": "Menganalisis data empiris dan membangun model analitik cerdas untuk sektor kelautan dan pedesaan."
+    },
+    {
+      "mata_kuliah": "AI Computing Platform",
+      "sks": 3,
+      "semester": 5,
+      "cpl_dibebankan": [
+        "CPL05",
+        "CPL08"
+      ],
+      "bahan_kajian": [
+        "BK18",
+        "BK19"
+      ],
+      "alasan": "Merancang implementasi sistem AI pada platform terakselerasi GPU dan komputasi tepi (edge computing)."
+    },
+    {
+      "mata_kuliah": "Pemrosesan Bahasa Alami",
+      "sks": 3,
+      "semester": 6,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL08"
+      ],
+      "bahan_kajian": [
+        "BK18"
+      ],
+      "alasan": "Menerapkan algoritma cerdas untuk pemrosesan teks dan bahasa daerah/lokal masyarakat pedesaan."
+    },
+    {
+      "mata_kuliah": "Data Mining",
+      "sks": 3,
+      "semester": 5,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL08"
+      ],
+      "bahan_kajian": [
+        "BK06",
+        "BK18"
+      ],
+      "alasan": "Mengekstraksi pola pengetahuan tersembunyi dari repositori data wilayah pesisir."
+    },
+    {
+      "mata_kuliah": "Deep Learning",
+      "sks": 3,
+      "semester": 6,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL08"
+      ],
+      "bahan_kajian": [
+        "BK18"
+      ],
+      "alasan": "Membangun arsitektur jaringan saraf tiruan mendalam untuk pengenalan pola kompleks pada domain lokal."
+    },
+    {
+      "mata_kuliah": "Computer Vision",
+      "sks": 3,
+      "semester": 6,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL08"
+      ],
+      "bahan_kajian": [
+        "BK17",
+        "BK18"
+      ],
+      "alasan": "Menerapkan algoritma visual cerdas untuk deteksi biota laut atau pemetaan wilayah perairan."
+    },
+    {
+      "mata_kuliah": "Penjaminan Kualitas Perangkat Lunak",
+      "sks": 3,
+      "semester": 5,
+      "cpl_dibebankan": [
+        "CPL02",
+        "CPL04"
+      ],
+      "bahan_kajian": [
+        "BK05",
+        "BK10"
+      ],
+      "alasan": "Mengevaluasi pengujian sistem, metrik kualitas, dan kepatuhan standar rekayasa perangkat lunak."
+    },
+    {
+      "mata_kuliah": "Web Semantic",
+      "sks": 3,
+      "semester": 6,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL05"
+      ],
+      "bahan_kajian": [
+        "BK06",
+        "BK18",
+        "BK19"
+      ],
+      "alasan": "Merancang representasi ontologi data web terhubung untuk integrasi informasi digital antarlembaga."
+    },
+    {
+      "mata_kuliah": "Enterprise Architecture",
+      "sks": 3,
+      "semester": 6,
+      "cpl_dibebankan": [
+        "CPL04",
+        "CPL05"
+      ],
+      "bahan_kajian": [
+        "BK03",
+        "BK10"
+      ],
+      "alasan": "Merancang cetak biru arsitektur teknologi informasi korporasi yang menyelaraskan strategi bisnis dan TI."
+    },
+    {
+      "mata_kuliah": "Teknik, Audit, dan Kontrol Sistem Informasi",
+      "sks": 3,
+      "semester": 7,
+      "cpl_dibebankan": [
+        "CPL02",
+        "CPL04"
+      ],
+      "bahan_kajian": [
+        "BK01",
+        "BK03"
+      ],
+      "alasan": "Menilai tata kelola sistem informasi dan integritas kontrol internal organisasi secara profesional."
+    },
+    {
+      "mata_kuliah": "Analisis Jejaring Sosial",
+      "sks": 3,
+      "semester": 7,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL08"
+      ],
+      "bahan_kajian": [
+        "BK12",
+        "BK18"
+      ],
+      "alasan": "Menganalisis pola interaksi komunitas pesisir di media digital berbasis struktur graf dan metrik jejaring."
+    },
+    {
+      "mata_kuliah": "Teknologi Blockchain",
+      "sks": 3,
+      "semester": 6,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL05"
+      ],
+      "bahan_kajian": [
+        "BK02",
+        "BK07"
+      ],
+      "alasan": "Menganalisis mekanisme konsensus buku besar terdistribusi dan merancang smart contract yang transparan."
+    },
+    {
+      "mata_kuliah": "Digital Forensic",
+      "sks": 3,
+      "semester": 7,
+      "cpl_dibebankan": [
+        "CPL02",
+        "CPL03"
+      ],
+      "bahan_kajian": [
+        "BK01",
+        "BK02"
+      ],
+      "alasan": "Melakukan investigasi insiden siber, ekstraksi bukti digital, dan pelaporan forensik secara berintegritas."
+    },
+    {
+      "mata_kuliah": "Wireless Sensors Network",
+      "sks": 3,
+      "semester": 6,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL05",
+        "CPL08"
+      ],
+      "bahan_kajian": [
+        "BK08",
+        "BK19"
+      ],
+      "alasan": "Merancang jaringan sensor nirkabel hemat daya untuk telemetri lingkungan laut dan lahan pertanian."
+    },
+    {
+      "mata_kuliah": "Software Defined Networking (SDN)",
+      "sks": 3,
+      "semester": 7,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL05"
+      ],
+      "bahan_kajian": [
+        "BK08"
+      ],
+      "alasan": "Menganalisis pemisahan control plane dan data plane pada rekayasa jaringan skala enterprise."
+    },
+    {
+      "mata_kuliah": "Cybersecurity",
+      "sks": 3,
+      "semester": 7,
+      "cpl_dibebankan": [
+        "CPL02",
+        "CPL03",
+        "CPL04"
+      ],
+      "bahan_kajian": [
+        "BK02"
+      ],
+      "alasan": "Menganalisis postur pertahanan keamanan siber dan merumuskan kebijakan mitigasi ancaman teknologi terpadu."
+    },
+    {
+      "mata_kuliah": "Parallel Computing and Cluster Networking",
+      "sks": 3,
+      "semester": 7,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL05"
+      ],
+      "bahan_kajian": [
+        "BK07",
+        "BK08"
+      ],
+      "alasan": "Mengkonfigurasi kluster komputasi terdistribusi berkinerja tinggi untuk pemrosesan data ilmiah intensif."
+    },
+    {
+      "mata_kuliah": "Network Management",
+      "sks": 3,
+      "semester": 7,
+      "cpl_dibebankan": [
+        "CPL03",
+        "CPL04"
+      ],
+      "bahan_kajian": [
+        "BK03",
+        "BK08"
+      ],
+      "alasan": "Mengelola pemantauan performa, ketersediaan, dan konfigurasi infrastruktur komunikasi data organisasi."
+    }
+  ]
+}

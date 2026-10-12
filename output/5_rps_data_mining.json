@@ -1,0 +1,160 @@
+{
+  "mata_kuliah": "Data Mining",
+  "sks": 3,
+  "semester": 5,
+  "deskripsi": "Mata kuliah Data Mining membekali mahasiswa dengan konsep, metode, dan teknik ekstraksi pengetahuan serta penemuan pola dari himpunan data besar. Cakupan materi mencakup siklus KDD/CRISP-DM, pra-pemrosesan data, asosiasi data, klasifikasi, klasterisasi, penambangan teks, serta evaluasi performa model prediktif dan deskriptif. Mata kuliah ini berorientasi pada penyelesaian masalah nyata berbasis data organisasi dan potensi keunggulan wilayah pesisir dan pedesaan selaras dengan visi Universitas Halu Oleo.",
+  "pertemuan": [
+    {
+      "minggu": 1,
+      "sub_cpmk": "Sub-CPMK-1",
+      "materi": "Konsep dasar data mining, siklus hidup KDD dan CRISP-DM, tipe-tipe data dan atribut organisasi",
+      "metode_pembelajaran": "Kuliah interaktif, diskusi kelompok",
+      "pengalaman_belajar": "Mendiskusikan perbedaan basis data operasional dengan data mining dan memetakan alur tahapan KDD pada studi kasus organisasi",
+      "bentuk_penilaian": "Kuis tertulis dan ringkasan konsep",
+      "bobot_persen": 3.0
+    },
+    {
+      "minggu": 2,
+      "sub_cpmk": "Sub-CPMK-2",
+      "materi": "Data pre-processing: teknik pembersihan data, penanganan missing value (imputasi), dan deteksi pencilan (outlier)",
+      "metode_pembelajaran": "Praktikum terbimbing, collaborative learning",
+      "pengalaman_belajar": "Mempraktikkan teknik imputasi data dan deteksi outlier pada dataset tabular kotor menggunakan pustaka Python (Pandas/Scikit-learn)",
+      "bentuk_penilaian": "Penilaian kinerja unjuk kerja praktikum",
+      "bobot_persen": 4.0
+    },
+    {
+      "minggu": 3,
+      "sub_cpmk": "Sub-CPMK-3",
+      "materi": "Data transformation, penskalaan fitur (standardisasi/normalisasi), dan reduksi dimensi (Principal Component Analysis)",
+      "metode_pembelajaran": "Problem-based learning, praktikum",
+      "pengalaman_belajar": "Menganalisis dampak reduksi dimensi dan penskalaan terhadap variansi serta sebaran data organisasi",
+      "bentuk_penilaian": "Laporan penugasan terstruktur analisis transformasi data",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 4,
+      "sub_cpmk": "Sub-CPMK-4",
+      "materi": "Association rule mining: konsep frequent itemset, algoritma Apriori, dan algoritma FP-Growth",
+      "metode_pembelajaran": "Case-based learning, simulasi komputasi",
+      "pengalaman_belajar": "Mengimplementasikan algoritma Apriori dan FP-Growth untuk menemukan asosiasi pola transaksi penjualan",
+      "bentuk_penilaian": "Tes unjuk kerja kode program dan interpretasi metrik support/confidence",
+      "bobot_persen": 4.0
+    },
+    {
+      "minggu": 5,
+      "sub_cpmk": "Sub-CPMK-5",
+      "materi": "Metode klasifikasi: Decision Tree (ID3/C4.5/CART) dan Naïve Bayes Classifier",
+      "metode_pembelajaran": "Kuliah interaktif, praktikum terpandu",
+      "pengalaman_belajar": "Mengembangkan skrip model klasifikasi Decision Tree dan Naïve Bayes untuk prediksi data terstruktur",
+      "bentuk_penilaian": "Tugas pemrograman dan rubrik kode sumber",
+      "bobot_persen": 4.0
+    },
+    {
+      "minggu": 6,
+      "sub_cpmk": "Sub-CPMK-6",
+      "materi": "Metode klasifikasi berbasis jarak dan margin: K-Nearest Neighbor (KNN) dan Support Vector Machine (SVM)",
+      "metode_pembelajaran": "Problem-based learning, praktikum",
+      "pengalaman_belajar": "Mengimplementasikan model klasifikasi KNN dan SVM multi-kelas serta memvariasikan parameter jarak dan kernel",
+      "bentuk_penilaian": "Lembar kerja praktikum dan tes pemrograman",
+      "bobot_persen": 4.0
+    },
+    {
+      "minggu": 7,
+      "sub_cpmk": "Sub-CPMK-7",
+      "materi": "Metode klasterisasi: K-Means Clustering, penentuan nilai K optimal (Elbow method), dan Hierarchical Clustering",
+      "metode_pembelajaran": "Inquiry-based learning, praktikum komputasi",
+      "pengalaman_belajar": "Mengimplementasikan pengelompokan data tanpa label serta menganalisis dendrogram dan nilai inersia",
+      "bentuk_penilaian": "Laporan praktikum klasterisasi data",
+      "bobot_persen": 4.0
+    },
+    {
+      "minggu": 8,
+      "sub_cpmk": "UTS",
+      "materi": "Evaluasi capaian materi minggu 1 sampai 7: pra-pemrosesan data, asosiasi, klasifikasi, dan klasterisasi",
+      "metode_pembelajaran": "Ujian tertulis dan unjuk kerja laboratorium",
+      "pengalaman_belajar": "Mengerjakan evaluasi tengah semester berupa studi kasus komputasi pra-pemrosesan hingga pemodelan data mining",
+      "bentuk_penilaian": "Ujian Tengah Semester (tes tertulis dan praktik terstruktur)",
+      "bobot_persen": 15.0
+    },
+    {
+      "minggu": 9,
+      "sub_cpmk": "Sub-CPMK-8",
+      "materi": "Text mining: ekstraksi fitur teks, pembersihan dokumen (tokenisasi, stopword, stemming), dan pembobotan TF-IDF",
+      "metode_pembelajaran": "Praktikum terpandu, diskusi teknis",
+      "pengalaman_belajar": "Mengimplementasikan tahapan text pre-processing dan pembobotan kata untuk klasifikasi sentimen dokumen teks",
+      "bentuk_penilaian": "Tugas pemrograman penambangan teks",
+      "bobot_persen": 4.0
+    },
+    {
+      "minggu": 10,
+      "sub_cpmk": "Sub-CPMK-9",
+      "materi": "Validasi model data mining: train-test split, stratified sampling, dan k-fold cross validation",
+      "metode_pembelajaran": "Problem-based learning, eksperimen komputasi",
+      "pengalaman_belajar": "Menguji stabilitas performa algoritma pembelajaran mesin menggunakan k-fold cross validation pada berbagai partisi data",
+      "bentuk_penilaian": "Laporan eksperimen pengujian validasi model",
+      "bobot_persen": 4.0
+    },
+    {
+      "minggu": 11,
+      "sub_cpmk": "Sub-CPMK-10",
+      "materi": "Evaluasi model: confusion matrix, precision, recall, F1-Score, ROC-AUC, dan silhouette coefficient",
+      "metode_pembelajaran": "Case method, telaah analitis",
+      "pengalaman_belajar": "Mengevaluasi dan membandingkan performa model klasifikasi pada dataset tidak seimbang serta kualitas separasi klaster",
+      "bentuk_penilaian": "Studi kasus evaluasi model komputasi dan rubrik penilaian analitis",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 12,
+      "sub_cpmk": "Sub-CPMK-11",
+      "materi": "Analisis domain persoalan data wilayah pesisir, kemaritiman, dan pedesaan (potensi perikanan, hasil tani, pola cuaca pesisir)",
+      "metode_pembelajaran": "Case-based learning, diskusi eksploratif",
+      "pengalaman_belajar": "Mengidentifikasi dan merumuskan karakteristik data lokal wilayah pesisir dan pedesaan yang relevan untuk solusi data mining",
+      "bentuk_penilaian": "Lembar analisis studi kasus domain lokal",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 13,
+      "sub_cpmk": "Sub-CPMK-12",
+      "materi": "Perancangan skema dan arsitektur model penambangan data cerdas terintegrasi untuk kasus spesifik pesisir dan pedesaan",
+      "metode_pembelajaran": "Project-based learning, konsultasi desain",
+      "pengalaman_belajar": "Merancang alur pipeline data mining terpadu mulai dari akuisisi data wilayah lokal hingga pemilihan arsitektur algoritma",
+      "bentuk_penilaian": "Dokumen perancangan proyek data mining (Milestone Proyek 1)",
+      "bobot_persen": 7.0
+    },
+    {
+      "minggu": 14,
+      "sub_cpmk": "Sub-CPMK-13",
+      "materi": "Pembangunan prototipe solusi model penambangan data cerdas berbasis dataset riil pesisir dan pedesaan",
+      "metode_pembelajaran": "Project-based learning, asistensi proyek",
+      "pengalaman_belajar": "Membangun prototipe sistem cerdas menggunakan dataset riil perikanan/pertanian pedesaan hingga tahap inferensi pola",
+      "bentuk_penilaian": "Unjuk kerja prototipe program dan rubrik implementasi (Milestone Proyek 2)",
+      "bobot_persen": 7.0
+    },
+    {
+      "minggu": 15,
+      "sub_cpmk": "Sub-CPMK-14",
+      "materi": "Visualisasi wawasan pola data, pembuatan dasbor interaktif, dan penyusunan laporan proyek portofolio saintifik",
+      "metode_pembelajaran": "Project-based learning, simulasi presentasi",
+      "pengalaman_belajar": "Mengembangkan visualisasi interpretasi hasil data mining dan menyusun laporan komprehensif untuk rekomendasi kebijakan",
+      "bentuk_penilaian": "Portofolio laporan proyek dan rubrik visualisasi wawasan data",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 16,
+      "sub_cpmk": "UAS",
+      "materi": "Evaluasi akhir proyek komprehensif data mining cerdas untuk wilayah pesisir dan pedesaan",
+      "metode_pembelajaran": "Presentasi proyek dan uji lisan",
+      "pengalaman_belajar": "Mempresentasikan dan mendemonstrasikan secara kelompok hasil prototipe proyek data mining di hadapan tim penguji",
+      "bentuk_penilaian": "Ujian Akhir Semester (penilaian proyek terpadu, demo aplikasi, dan presentasi)",
+      "bobot_persen": 20.0
+    }
+  ],
+  "referensi": [
+    "Han, J., Kamber, M., & Pei, J. (2022). Data Mining: Concepts and Techniques (4th ed.). Morgan Kaufmann.",
+    "Tan, P.-N., Steinbach, M., Karpatne, A., & Kumar, V. (2018). Introduction to Data Mining (2nd ed.). Pearson Education.",
+    "Witten, I. H., Frank, E., Hall, M. A., & Pal, C. J. (2016). Data Mining: Practical Machine Learning Tools and Techniques (4th ed.). Morgan Kaufmann.",
+    "Provost, F., & Fawcett, T. (2013). Data Science for Business: What You Need to Know about Data Mining and Data-Analytic Thinking. O'Reilly Media.",
+    "Manning, C. D., Raghavan, P., & Schütze, H. (2008). Introduction to Information Retrieval. Cambridge University Press.",
+    "Jurnal Ilmiah Nasional/Internasional Terindeks terkait Penerapan Data Science dan AI pada Sektor Kelautan, Pesisir, dan Pertanian Pedesaan (2020-2025)."
+  ]
+}

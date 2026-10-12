@@ -1,0 +1,106 @@
+{
+  "cpl": [
+    {
+      "kode": "CPL01",
+      "ranah": "Sikap",
+      "rumusan": "Mampu menginternalisasi nilai-nilai ketakwaan, etika Pancasila, dan kesadaran bela negara dalam praktik kehidupan bermasyarakat.",
+      "profil_lulusan": [
+        "PL03",
+        "PL04"
+      ],
+      "alasan": "Mengacu pada SN-Dikti ranah sikap dan visi kebangsaan kurikulum draf 2026, menggantikan rumusan kurikulum 2022 dengan kata kerja afektif terukur."
+    },
+    {
+      "kode": "CPL02",
+      "ranah": "Sikap",
+      "rumusan": "Mampu menunjukkan integritas profesional dan ketaatan pada etika profesi bidang teknologi informasi dalam tim multidisiplin.",
+      "profil_lulusan": [
+        "PL01",
+        "PL02",
+        "PL03"
+      ],
+      "alasan": "Dijabarkan dari draf 2026 CPL02 dan SN-Dikti untuk membina tanggung jawab moral dan etika profesi komputasi."
+    },
+    {
+      "kode": "CPL03",
+      "ranah": "Pengetahuan",
+      "rumusan": "Mampu menganalisis prinsip kerja sistem komputer serta penerapan algoritma komputasi untuk penyelesaian masalah organisasi.",
+      "profil_lulusan": [
+        "PL01",
+        "PL04"
+      ],
+      "alasan": "Mengoreksi kata kerja tidak terukur 'memahami' pada draf 2026 menjadi kata kerja Bloom C4 'menganalisis' sesuai KKNI level 6 dan panduan APTIKOM."
+    },
+    {
+      "kode": "CPL04",
+      "ranah": "Keterampilan Khusus",
+      "rumusan": "Mampu memformulasikan solusi komputasi kompleks dalam perencanaan dan tata kelola proyek teknologi informasi lintas disiplin.",
+      "profil_lulusan": [
+        "PL01",
+        "PL03"
+      ],
+      "alasan": "Mengadaptasi CPL04 draf 2026 menjadi satu KKO terukur tingkat C4/C5 untuk mendukung peran Senior Systems Analyst dan Software Project Manager."
+    },
+    {
+      "kode": "CPL05",
+      "ranah": "Pengetahuan",
+      "rumusan": "Mampu merancang arsitektur aplikasi teknologi multiplatform berbasis kebutuhan industri dan masyarakat.",
+      "profil_lulusan": [
+        "PL01",
+        "PL04"
+      ],
+      "alasan": "Memperbaiki rumusan draf 2026 yang bermakna ganda menjadi KKO terukur C6 'merancang' sesuai standar keilmuan APTIKOM."
+    },
+    {
+      "kode": "CPL06",
+      "ranah": "Keterampilan Umum",
+      "rumusan": "Mampu mendemonstrasikan komunikasi lisan dan tertulis secara efektif dalam kolaborasi kerja kelompok.",
+      "profil_lulusan": [
+        "PL02",
+        "PL03"
+      ],
+      "alasan": "Dijabarkan dari SN-Dikti ranah Keterampilan Umum dan CPL06 draf 2026 dengan KKO terukur."
+    },
+    {
+      "kode": "CPL07",
+      "ranah": "Keterampilan Umum",
+      "rumusan": "Mampu menyusun publikasi ilmiah dari hasil kajian implikasi pengembangan atau implementasi teknologi komputer.",
+      "profil_lulusan": [
+        "PL01",
+        "PL02",
+        "PL04"
+      ],
+      "alasan": "Mengacu pada SN-Dikti Keterampilan Umum (penyusunan karya saintifik/skripsi) dan CPL07 draf 2026."
+    },
+    {
+      "kode": "CPL08",
+      "ranah": "Keterampilan Khusus",
+      "rumusan": "Mampu mengimplementasikan metode kecerdasan artifisial untuk memecahkan persoalan komputasi di wilayah pesisir dan pedesaan.",
+      "profil_lulusan": [
+        "PL03",
+        "PL04"
+      ],
+      "alasan": "Mewujudkan profil lulusan PL04 dan keunggulan spesifik UHO bidang wilayah pesisir dan pedesaan sesuai standar kurikulum APTIKOM."
+    },
+    {
+      "kode": "CPL09",
+      "ranah": "Keterampilan Khusus",
+      "rumusan": "Mampu mengevaluasi antarmuka dan aspek pengalaman pengguna pada aplikasi interaktif web maupun mobile.",
+      "profil_lulusan": [
+        "PL02",
+        "PL03"
+      ],
+      "alasan": "Dijabarkan dari bahan kajian BK04/BK09 dan CPL09 draf 2026 dengan tingkat evaluasi C5 sesuai KKNI jenjang sarjana."
+    },
+    {
+      "kode": "CPL10",
+      "ranah": "Keterampilan Khusus",
+      "rumusan": "Mampu membangun perangkat lunak multiplatform yang adaptif terhadap karakteristik kebutuhan masyarakat pesisir dan pedesaan.",
+      "profil_lulusan": [
+        "PL02",
+        "PL03"
+      ],
+      "alasan": "Mempertegas CPL10 draf 2026 dengan KKO operasional Bloom C6 'membangun' yang selaras dengan profil rekayasa perangkat lunak dan keunggulan lokal."
+    }
+  ]
+}

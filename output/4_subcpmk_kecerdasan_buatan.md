@@ -1,0 +1,16 @@
+# Sub-CPMK Kecerdasan Buatan (MK12)
+
+| Kode | Rumusan | CPMK | Bloom | Indikator |
+|---|---|---|---|---|
+| Sub-CPMK-1 | Menjelaskan konsep dasar kecerdasan buatan, agen cerdas, dan lingkungan masalah komputasi. | CPMK-1 | C2 | Ketepatan mendefinisikan karakteristik agen cerdas<br>Ketepatan mengklasifikasikan tipe-tipe lingkungan masalah |
+| Sub-CPMK-2 | Memformulasikan masalah komputasi ke dalam representasi ruang keadaan (state space). | CPMK-1 | C3 | Kesesuaian pendefinisian initial state, goal state, dan operator transisi<br>Ketepatan memetakan masalah dunia nyata ke dalam graf ruang keadaan |
+| Sub-CPMK-3 | Menerapkan metode pencarian buta (uninformed search) seperti BFS dan DFS untuk menemukan solusi. | CPMK-1 | C3 | Ketepatan langkah penelusuran graf menggunakan BFS dan DFS<br>Kebenaran penentuan jalur solusi yang dihasilkan |
+| Sub-CPMK-4 | Mengonstruksi representasi pengetahuan menggunakan logika proposisional dan logika predikat. | CPMK-1 | C3 | Ketepatan menerjemahkan pernyataan bahasa alami ke dalam sintaksis logika formal<br>Keabsahan penarikan kesimpulan menggunakan aturan inferensi |
+| Sub-CPMK-5 | Menerapkan algoritma pencarian terbimbing (informed/heuristic search) seperti Greedy Best-First Search dan A*. | CPMK-2 | C3 | Ketepatan menghitung nilai fungsi evaluasi f(n) pada setiap node<br>Kecepatan dan ketepatan penemuan jalur solusi optimal |
+| Sub-CPMK-6 | Menganalisis efektivitas fungsi heuristik yang berbeda dalam menyelesaikan masalah optimasi. | CPMK-2 | C4 | Ketajaman analisis perbandingan nilai heuristik yang admissible dan konsisten<br>Kejelasan argumentasi pemilihan fungsi heuristik terbaik |
+| Sub-CPMK-7 | Menganalisis kinerja algoritma pencarian lokal (Local Search) seperti Hill Climbing dan Simulated Annealing. | CPMK-2 | C4 | Ketepatan mengidentifikasi kelemahan local maxima pada Hill Climbing<br>Kesesuaian parameter temperatur pada Simulated Annealing untuk menghindari local optima |
+| Sub-CPMK-8 | Menganalisis strategi pencarian adversarial menggunakan algoritma Minimax dan Alpha-Beta Pruning. | CPMK-2 | C4 | Ketepatan perhitungan nilai utilitas pada pohon keputusan game<br>Efisiensi pemangkasan cabang pohon keputusan menggunakan Alpha-Beta Pruning |
+| Sub-CPMK-9 | Menjelaskan arsitektur sistem pakar dan mekanisme inferensi (forward dan backward chaining). | CPMK-3 | C2 | Ketepatan membedakan komponen basis pengetahuan dan mesin inferensi<br>Kesesuaian alur penalaran forward dan backward chaining |
+| Sub-CPMK-10 | Menerapkan konsep himpunan fuzzy, fungsi keanggotaan, dan aturan fuzzy (fuzzy rules). | CPMK-3 | C3 | Ketepatan menghitung derajat keanggotaan variabel input<br>Kebenaran pembentukan aturan implikasi fuzzy |
+| Sub-CPMK-11 | Mengimplementasikan metode logika fuzzy (Mamdani atau Sugeno) untuk menyelesaikan masalah penentuan kelayakan wilayah tangkap nelayan pesisir. | CPMK-3 | C3 | Kesesuaian tahapan fuzzifikasi, inferensi, dan defuzzifikasi<br>Ketepatan hasil keputusan kelayakan berdasarkan parameter pesisir |
+| Sub-CPMK-12 | Mengimplementasikan sistem pakar berbasis aturan untuk mendiagnosis penyakit tanaman pertanian di pedesaan. | CPMK-3 | C3 | Kelengkapan representasi aturan diagnosis penyakit tanaman<br>Kesesuaian solusi penanganan yang dihasilkan oleh sistem pakar |

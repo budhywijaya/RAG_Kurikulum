@@ -1,0 +1,43 @@
+{
+  "mata_kuliah": "Data Mining",
+  "cpmk": [
+    {
+      "kode": "CPMK-1",
+      "rumusan": "Menganalisis tahapan pra-pemrosesan data dan algoritma data mining yang tepat untuk penyelesaian masalah berbasis data organisasi.",
+      "cpl_terkait": [
+        "CPL03"
+      ],
+      "level_bloom": "C4",
+      "kata_kerja": "Menganalisis"
+    },
+    {
+      "kode": "CPMK-2",
+      "rumusan": "Mengimplementasikan metode kecerdasan artifisial dan penambangan data seperti klasifikasi, klasterisasi, dan asosiasi pada dataset terstruktur maupun semi-terstruktur.",
+      "cpl_terkait": [
+        "CPL03",
+        "CPL08"
+      ],
+      "level_bloom": "C3",
+      "kata_kerja": "Mengimplementasikan"
+    },
+    {
+      "kode": "CPMK-3",
+      "rumusan": "Mengevaluasi performa model data mining menggunakan metrik validasi yang relevan guna memastikan keandalan pola data yang dihasilkan.",
+      "cpl_terkait": [
+        "CPL03"
+      ],
+      "level_bloom": "C5",
+      "kata_kerja": "Mengevaluasi"
+    },
+    {
+      "kode": "CPMK-4",
+      "rumusan": "Membangun solusi model penambangan data cerdas untuk memecahkan persoalan komputasi nyata pada sektor wilayah pesisir dan pedesaan.",
+      "cpl_terkait": [
+        "CPL08"
+      ],
+      "level_bloom": "C6",
+      "kata_kerja": "Membangun"
+    }
+  ],
+  "catatan_revisi": "Perumusan CPMK telah diselaraskan dengan kaidah OBE dan KKNI level 6 dengan mengganti kata kerja tidak terukur (seperti 'memahami konsep data mining') menjadi kata kerja operasional terukur (C3-C6: Menganalisis, Mengimplementasikan, Mengevaluasi, Membangun). Setiap CPMK telah dipetakan secara terukur ke CPL03 dan CPL08 serta mengintegrasikan keunggulan lokal pesisir dan pedesaan sesuai visi kurikulum UHO 2026."
+}
