@@ -1,0 +1,42 @@
+{
+  "mata_kuliah": "Jaringan Komputer",
+  "cpmk": [
+    {
+      "kode": "CPMK-1",
+      "rumusan": "Menganalisis prinsip kerja model arsitektur jaringan berlapis (OSI dan TCP/IP) serta protokol komunikasi data pada sistem komputasi.",
+      "cpl_terkait": [
+        "CPL03"
+      ],
+      "level_bloom": "C4",
+      "kata_kerja": "menganalisis"
+    },
+    {
+      "kode": "CPMK-2",
+      "rumusan": "Mengimplementasikan skema pengalamatan logika (IPv4/IPv6, subnetting) dan algoritma perutean dinamis pada infrastruktur jaringan organisasi.",
+      "cpl_terkait": [
+        "CPL03"
+      ],
+      "level_bloom": "C3",
+      "kata_kerja": "mengimplementasikan"
+    },
+    {
+      "kode": "CPMK-3",
+      "rumusan": "Merancang arsitektur jaringan komputer lokal dan terdistribusi yang aman serta skalabel untuk mendukung ekosistem aplikasi multiplatform.",
+      "cpl_terkait": [
+        "CPL05"
+      ],
+      "level_bloom": "C6",
+      "kata_kerja": "merancang"
+    },
+    {
+      "kode": "CPMK-4",
+      "rumusan": "Mengevaluasi kinerja transmisi data dan keandalan koneksi jaringan multiplatform berbasis parameter Quality of Service (QoS).",
+      "cpl_terkait": [
+        "CPL05"
+      ],
+      "level_bloom": "C5",
+      "kata_kerja": "mengevaluasi"
+    }
+  ],
+  "catatan_revisi": "Menghilangkan kata kerja tidak terukur (seperti 'memahami konsep jaringan' pada RPS lama) dan menggantinya dengan kata kerja operasional Bloom level C3-C6 sesuai kualifikasi KKNI Level 6 untuk mata kuliah 4 SKS, serta memastikan keterikatan eksplisit terhadap CPL03 dan CPL05."
+}

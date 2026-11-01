@@ -17,6 +17,9 @@ class Rag
 
     public const EKSTENSI_DOKUMEN = ['md', 'txt', 'pdf'];
 
+    /** Nama lama tetap diterima untuk tautan dan instalasi yang belum dipindahkan. */
+    public const ALIAS_FOLDER_DOKUMEN = ['acuan' => 'landasan_kurikulum', 'rps_lama' => 'referensi_pendukung'];
+
     /** Hasil tahap sebelumnya yang wajib ada sebelum sebuah tahap dijalankan. */
     public const PRASYARAT = ['cpl' => null, 'pemetaan' => 'cpl', 'cpmk' => 'pemetaan', 'subcpmk' => 'cpmk', 'rps' => 'subcpmk'];
 
@@ -42,11 +45,23 @@ class Rag
     // ------------------------------------------------------------
     public function folderDokumen(string $folder): string
     {
+        return $this->base($this->folderDokumenRelatif($folder));
+    }
+
+    public function folderDokumenRelatif(string $folder): string
+    {
+        $folder = self::ALIAS_FOLDER_DOKUMEN[$folder] ?? $folder;
         if (! array_key_exists($folder, config('rag.folder_dokumen'))) {
             throw new InvalidArgumentException("Folder tidak dikenal: $folder");
         }
 
-        return $this->base("dokumen/$folder");
+        $lama = array_search($folder, self::ALIAS_FOLDER_DOKUMEN, true);
+        if (! File::isDirectory($this->base("dokumen/$folder")) && $lama !== false
+            && File::isDirectory($this->base("dokumen/$lama"))) {
+            return "dokumen/$lama";
+        }
+
+        return "dokumen/$folder";
     }
 
     public function daftarDokumen(string $folder): array
@@ -145,14 +160,14 @@ class Rag
             return ['ada' => false];
         }
         $data = json_decode(File::get($chunks), true) ?: [];
-        $terbaruDok = collect($this->daftarDokumen('rps_lama'))->max('diubah') ?? 0;
+        $terbaruDok = collect($this->daftarDokumen('referensi_pendukung'))->max('diubah') ?? 0;
 
         return [
             'ada' => true,
             'chunk' => count($data),
             'dokumen' => collect($data)->pluck('sumber')->unique()->count(),
             'diubah' => File::lastModified($chunks),
-            // dokumen rps_lama lebih baru dari index -> perlu index ulang
+            // referensi pendukung lebih baru dari index -> perlu index ulang
             'usang' => $terbaruDok > File::lastModified($chunks),
         ];
     }
@@ -228,6 +243,7 @@ class Rag
         }
 
         $path = $this->pathHasil($nama);
+        (new ReviewHasil($this))->sebelumPerubahan();
         if (File::exists($path)) {
             File::copy($path, $this->base("output/$nama.json.bak"));
         }

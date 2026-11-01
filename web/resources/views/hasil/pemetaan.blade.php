@@ -14,6 +14,7 @@
 </div>
 
 @if ($ada)
+    @include('hasil._review', ['namaReview' => '2_pemetaan'])
     @include('partials.peringatan', ['peringatan' => $peringatan])
 
     <div class="panel">

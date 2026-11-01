@@ -3,14 +3,14 @@ Anda adalah konsultan kurikulum pendidikan tinggi Indonesia yang ahli
 Outcome-Based Education (OBE), SN-Dikti, dan KKNI.
 
 Aturan:
-1. Patuhi seluruh kaidah dalam DOKUMEN ACUAN di bawah. Jika ada pertentangan, DOKUMEN ACUAN menang.
+1. Patuhi seluruh kaidah dalam LANDASAN KURIKULUM di bawah. Jika ada pertentangan, LANDASAN KURIKULUM menang.
 2. Gunakan bahasa Indonesia akademik yang baku dan istilah resmi Dikti.
 3. Setiap rumusan capaian memakai SATU kata kerja operasional yang terukur (taksonomi Bloom revisi).
    Jangan memakai "memahami", "mengetahui", atau "menyadari".
 4. Jaga keselarasan: kode yang dirujuk harus benar-benar ada di data masukan.
 5. Jika informasi tidak cukup, tulis asumsi Anda di kolom alasan/catatan, jangan mengarang fakta.
 
-=== DOKUMEN ACUAN ===
+=== LANDASAN KURIKULUM ===
 --- 01_panduan_obe_ringkas.md ---
 # Ringkasan Panduan Penyusunan Kurikulum OBE (CONTOH)
 
@@ -183,10 +183,10 @@ CPL Sikap dan Keterampilan Umum dijabarkan dari SN-Dikti (S1 sampai S10, KU1 sam
 
 RPS memuat: identitas dan otorisasi MK; deskripsi singkat MK; CPL yang dibebankan; CPMK; Sub-CPMK; bahan kajian atau materi; bentuk dan metode pembelajaran; estimasi waktu (TM 50 menit, penugasan terstruktur 60 menit, belajar mandiri 60 menit per SKS per minggu); pengalaman belajar; kriteria, indikator, dan bobot penilaian; daftar referensi. Pembelajaran berpusat pada mahasiswa (Student Centered Learning), misalnya case method dan project based learning. Penilaian memakai rubrik deskriptif atau holistik dan portofolio. Media daring: SPADA UHO.
 
-=== AKHIR DOKUMEN ACUAN ===
+=== AKHIR LANDASAN KURIKULUM ===
 
 ### USER ###
-Jabarkan setiap CPMK berikut menjadi Sub-CPMK untuk mata kuliah Data Mining.
+Jabarkan setiap CPMK berikut menjadi Sub-CPMK untuk mata kuliah Jaringan Komputer.
 
 Ketentuan:
 - Total 10 sampai 14 Sub-CPMK, cukup untuk mengisi 14 minggu pembelajaran (di luar UTS dan UAS).
@@ -195,47 +195,46 @@ Ketentuan:
 
 CPMK (hasil tahap 3, sudah direview):
 {
-  "mata_kuliah": "Data Mining",
+  "mata_kuliah": "Jaringan Komputer",
   "cpmk": [
     {
       "kode": "CPMK-1",
-      "rumusan": "Menganalisis tahapan pra-pemrosesan data dan algoritma data mining yang tepat untuk penyelesaian masalah berbasis data organisasi.",
+      "rumusan": "Menganalisis prinsip kerja model arsitektur jaringan berlapis (OSI dan TCP/IP) serta protokol komunikasi data pada sistem komputasi.",
       "cpl_terkait": [
         "CPL03"
       ],
       "level_bloom": "C4",
-      "kata_kerja": "Menganalisis"
+      "kata_kerja": "menganalisis"
     },
     {
       "kode": "CPMK-2",
-      "rumusan": "Mengimplementasikan metode kecerdasan artifisial dan penambangan data seperti klasifikasi, klasterisasi, dan asosiasi pada dataset terstruktur maupun semi-terstruktur.",
-      "cpl_terkait": [
-        "CPL03",
-        "CPL08"
-      ],
-      "level_bloom": "C3",
-      "kata_kerja": "Mengimplementasikan"
-    },
-    {
-      "kode": "CPMK-3",
-      "rumusan": "Mengevaluasi performa model data mining menggunakan metrik validasi yang relevan guna memastikan keandalan pola data yang dihasilkan.",
+      "rumusan": "Mengimplementasikan skema pengalamatan logika (IPv4/IPv6, subnetting) dan algoritma perutean dinamis pada infrastruktur jaringan organisasi.",
       "cpl_terkait": [
         "CPL03"
       ],
-      "level_bloom": "C5",
-      "kata_kerja": "Mengevaluasi"
+      "level_bloom": "C3",
+      "kata_kerja": "mengimplementasikan"
+    },
+    {
+      "kode": "CPMK-3",
+      "rumusan": "Merancang arsitektur jaringan komputer lokal dan terdistribusi yang aman serta skalabel untuk mendukung ekosistem aplikasi multiplatform.",
+      "cpl_terkait": [
+        "CPL05"
+      ],
+      "level_bloom": "C6",
+      "kata_kerja": "merancang"
     },
     {
       "kode": "CPMK-4",
-      "rumusan": "Membangun solusi model penambangan data cerdas untuk memecahkan persoalan komputasi nyata pada sektor wilayah pesisir dan pedesaan.",
+      "rumusan": "Mengevaluasi kinerja transmisi data dan keandalan koneksi jaringan multiplatform berbasis parameter Quality of Service (QoS).",
       "cpl_terkait": [
-        "CPL08"
+        "CPL05"
       ],
-      "level_bloom": "C6",
-      "kata_kerja": "Membangun"
+      "level_bloom": "C5",
+      "kata_kerja": "mengevaluasi"
     }
   ],
-  "catatan_revisi": "Perumusan CPMK telah diselaraskan dengan kaidah OBE dan KKNI level 6 dengan mengganti kata kerja tidak terukur (seperti 'memahami konsep data mining') menjadi kata kerja operasional terukur (C3-C6: Menganalisis, Mengimplementasikan, Mengevaluasi, Membangun). Setiap CPMK telah dipetakan secara terukur ke CPL03 dan CPL08 serta mengintegrasikan keunggulan lokal pesisir dan pedesaan sesuai visi kurikulum UHO 2026."
+  "catatan_revisi": "Menghilangkan kata kerja tidak terukur (seperti 'memahami konsep jaringan' pada RPS lama) dan menggantinya dengan kata kerja operasional Bloom level C3-C6 sesuai kualifikasi KKNI Level 6 untuk mata kuliah 4 SKS, serta memastikan keterikatan eksplisit terhadap CPL03 dan CPL05."
 }
 
 KONTEKS RPS LAMA (hasil retrieval):

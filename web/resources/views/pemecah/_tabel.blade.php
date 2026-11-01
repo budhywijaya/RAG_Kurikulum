@@ -7,7 +7,13 @@
             @foreach ($baris as $b)
                 <tr>
                     @foreach ($b as $i => $sel)
-                        <td @class(['kode' => $i === 0 && $kolom[0] === 'Kode', 'muted kecil' => $kolom[$i] === 'Hal.'])>{{ $sel }}</td>
+                        <td @class(['kode' => $i === 0 && $kolom[0] === 'Kode', 'muted kecil' => $kolom[$i] === 'Hal.'])>
+                            @if ($kolom[$i] === 'Hal.' && $sumberAda && filter_var($sel, FILTER_VALIDATE_INT) !== false && (int) $sel > 0)
+                                <a class="tautan-sumber" data-halaman="{{ (int) $sel }}" href="{{ route('pemecah.sumber', $h['sumber']) }}{{ $sumberPdf ? '#page='.(int) $sel : '' }}" target="_blank" rel="noopener">Lihat sumber halaman {{ (int) $sel }}</a>
+                            @else
+                                {{ $sel ?: '–' }}
+                            @endif
+                        </td>
                     @endforeach
                 </tr>
             @endforeach

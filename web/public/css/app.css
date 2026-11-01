@@ -221,3 +221,100 @@ details.panel[open] > summary { margin-bottom: .75rem; }
 .tooltip-grafik .baris-tt { display: flex; align-items: center; gap: .5rem; margin-top: .2rem; }
 .tooltip-grafik .baris-tt i { width: 12px; height: 2px; border-radius: 1px; display: inline-block; }
 .tooltip-grafik .baris-tt strong { margin-left: auto; font-variant-numeric: tabular-nums; }
+
+/* Academic workspace: restrained emphasis and comfortable reading. */
+.shell { grid-template-columns: 252px minmax(0, 1fr); }
+.side { padding: 1.75rem 1.1rem; }
+.brand { color: var(--brand); padding: 0 .65rem 1.25rem; border-bottom: 1px solid var(--line); font-size: 1.08rem; letter-spacing: -.02em; }
+.brand small { margin-top: .5rem; line-height: 1.6; letter-spacing: 0; }
+.nav a { padding: .65rem .8rem; margin-bottom: 4px; font-size: .92rem; border: 1px solid transparent; }
+.nav a.aktif { border-color: var(--line); box-shadow: inset 3px 0 var(--brand); }
+.nav .grup { margin-top: 1.5rem; font-weight: 650; }
+.main { width: 100%; padding: 2.25rem clamp(1.25rem, 3vw, 3rem) 4rem; }
+h1 { font-size: clamp(1.5rem, 2.3vw, 2rem); line-height: 1.25; letter-spacing: -.035em; font-weight: 700; }
+h2 { font-size: 1.1rem; line-height: 1.4; letter-spacing: -.015em; }
+.kepala { margin-bottom: 1.75rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
+.kepala .sub { margin-top: .6rem; max-width: 75ch; font-size: .92rem; line-height: 1.7; }
+.panel { padding: 1.5rem; border-radius: 12px; box-shadow: 0 2px 5px rgb(15 35 55 / 3%); margin-bottom: 1.5rem; }
+.grid { gap: 1.15rem; margin-bottom: 1.5rem; }
+.stat { border-top: 3px solid var(--brand); }
+.stat .angka { text-align: left; font-size: 2rem; letter-spacing: -.035em; color: var(--brand); line-height: 1.3; margin-bottom: .5rem; }
+.stat .ket { line-height: 1.7; }
+.stat .ket .lencana { margin-left: .3rem; }
+.btn { min-height: 40px; padding: .55rem 1rem; font-weight: 550; transition: background-color .15s, border-color .15s; }
+.btn.kecil { min-height: 34px; padding: .38rem .75rem; font-size: .82rem; }
+.btn.utama { box-shadow: 0 2px 3px rgb(15 35 55 / 8%); }
+.btn.utama:hover { filter: brightness(.94); }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+.langkah { padding: 1.15rem; gap: .7rem; background: var(--bg); border-radius: 10px; }
+.langkah .judul { font-size: 1rem; }
+.langkah > :last-child { margin-top: auto; }
+.alur { gap: 1rem; }
+.lencana { font-weight: 550; padding: .18rem .6rem; }
+th { text-transform: none; letter-spacing: 0; font-size: .82rem; padding: .85rem .8rem; }
+td { padding: .85rem .8rem; line-height: 1.65; }
+tbody tr:hover td { background-color: var(--brand-soft); }
+.tabel-wrap { border: 1px solid var(--line); border-radius: 8px; }
+.tabel-wrap th { white-space: nowrap; }
+.matriks th:first-child, .matriks td:first-child { position: sticky; left: 0; background: var(--panel); z-index: 1; min-width: 180px; border-right: 1px solid var(--line); }
+.tab { gap: .5rem; }
+.tab a { padding: .75rem 1rem; }
+.tab a.aktif { background: var(--brand-soft); border-radius: 8px 8px 0 0; }
+.alert { line-height: 1.7; padding: 1rem 1.15rem; }
+.kosong { padding: 3rem 1.5rem; line-height: 1.8; }
+input[type=text], input[type=password], select, textarea { padding: .65rem .8rem; }
+.token-sisi { padding: 1rem .65rem 0; }
+@media (max-width: 1100px) and (min-width: 861px) {
+  .shell { grid-template-columns: 222px minmax(0, 1fr); }
+  .main { padding: 1.75rem 1.25rem 3rem; }
+}
+@media (max-width: 860px) {
+  .shell { grid-template-columns: minmax(0, 1fr); }
+  .side { padding: 1rem; }
+  .brand { padding-bottom: .75rem; margin-bottom: .75rem; }
+  .nav { display: flex; overflow-x: auto; gap: .4rem; padding-bottom: .35rem; }
+  .nav a { flex-shrink: 0; margin: 0; }
+  .nav .grup { display: none; }
+  .nav .sub { padding-left: .8rem; }
+  .token-sisi { display: none !important; }
+  .main { padding: 1.5rem 1rem 3rem; }
+  .panel { padding: 1.1rem; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  .stat .angka { font-size: 1.65rem; }
+  .btn.kecil { min-height: 40px; }
+  .tabel-wrap table { min-width: 560px; }
+}
+@media (max-width: 380px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .titik { animation: none; } }
+.editor-group { min-width:0; border:1px solid var(--line); border-radius:10px; padding:1.25rem; margin:0 0 1.25rem; }
+.editor-group legend { padding:0 .5rem; font-weight:650; color:var(--brand); }
+.editor-group input[type=number] { width:100%; padding:.65rem; border:1px solid var(--line); border-radius:8px; background:var(--panel); color:var(--ink); }
+.editor-footer { position:sticky; bottom:0; background:var(--panel); border-top:1px solid var(--line); padding:1rem 0; }
+.next-step { border-left:4px solid var(--brand); }
+
+/* Daftar mata kuliah: filter dapat dipakai tanpa JavaScript. */
+.mk-filters { display: grid; grid-template-columns: minmax(180px, 2fr) repeat(2, minmax(145px, 1fr)); gap: 1rem; margin: .75rem 0; }
+.mk-filters input[type=search] { width: 100%; min-height: 44px; padding: .65rem .8rem; font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.mk-filter-actions { grid-column: 1 / -1; }
+.mk-count { margin: 1rem 0 .75rem; font-weight: 600; }
+.mk-check { display: inline-flex; align-items: center; gap: .45rem; margin: 0 .75rem 0 0; min-height: 44px; font-weight: 400; }
+.mk-table { max-height: 65vh; overflow: auto; position: relative; }
+.mk-table table { min-width: 720px; }
+.mk-table thead th { position: sticky; top: 0; z-index: 2; background: var(--bg); box-shadow: 0 1px var(--line); }
+.mk-table.ringkas td { padding: .45rem .7rem; line-height: 1.45; }
+.mk-table.ringkas th { padding: .65rem .7rem; }
+.mk-table:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+.review-diff { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.review-diff > div { min-width: 0; }
+.progress-cards { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+.progress-cards .stat { padding-top: .75rem; }
+.progress-cards small { font-size: .9rem; font-weight: 400; color: var(--muted); }
+progress { width: 100%; height: 14px; accent-color: var(--brand); }
+.workspace-choice { display: flex; align-items: end; gap: .75rem; flex-wrap: wrap; margin-top: 1rem; }
+.workspace-choice > div { flex: 1; min-width: min(250px, 100%); }
+.mk-table .lencana { white-space: normal; max-width: 150px; }
+@media (max-width: 640px) {
+  .mk-filters { grid-template-columns: minmax(0, 1fr); }
+  .review-diff { grid-template-columns: minmax(0, 1fr); }
+  .grid.progress-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

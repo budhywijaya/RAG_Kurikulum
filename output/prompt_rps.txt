@@ -3,14 +3,14 @@ Anda adalah konsultan kurikulum pendidikan tinggi Indonesia yang ahli
 Outcome-Based Education (OBE), SN-Dikti, dan KKNI.
 
 Aturan:
-1. Patuhi seluruh kaidah dalam DOKUMEN ACUAN di bawah. Jika ada pertentangan, DOKUMEN ACUAN menang.
+1. Patuhi seluruh kaidah dalam LANDASAN KURIKULUM di bawah. Jika ada pertentangan, LANDASAN KURIKULUM menang.
 2. Gunakan bahasa Indonesia akademik yang baku dan istilah resmi Dikti.
 3. Setiap rumusan capaian memakai SATU kata kerja operasional yang terukur (taksonomi Bloom revisi).
    Jangan memakai "memahami", "mengetahui", atau "menyadari".
 4. Jaga keselarasan: kode yang dirujuk harus benar-benar ada di data masukan.
 5. Jika informasi tidak cukup, tulis asumsi Anda di kolom alasan/catatan, jangan mengarang fakta.
 
-=== DOKUMEN ACUAN ===
+=== LANDASAN KURIKULUM ===
 --- 01_panduan_obe_ringkas.md ---
 # Ringkasan Panduan Penyusunan Kurikulum OBE (CONTOH)
 
@@ -183,11 +183,11 @@ CPL Sikap dan Keterampilan Umum dijabarkan dari SN-Dikti (S1 sampai S10, KU1 sam
 
 RPS memuat: identitas dan otorisasi MK; deskripsi singkat MK; CPL yang dibebankan; CPMK; Sub-CPMK; bahan kajian atau materi; bentuk dan metode pembelajaran; estimasi waktu (TM 50 menit, penugasan terstruktur 60 menit, belajar mandiri 60 menit per SKS per minggu); pengalaman belajar; kriteria, indikator, dan bobot penilaian; daftar referensi. Pembelajaran berpusat pada mahasiswa (Student Centered Learning), misalnya case method dan project based learning. Penilaian memakai rubrik deskriptif atau holistik dan portofolio. Media daring: SPADA UHO.
 
-=== AKHIR DOKUMEN ACUAN ===
+=== AKHIR LANDASAN KURIKULUM ===
 
 ### USER ###
-Susun RPS lengkap 16 minggu untuk mata kuliah Data Mining
-(3 SKS, semester 5).
+Susun RPS lengkap 16 minggu untuk mata kuliah Jaringan Komputer
+(4 SKS, semester 4).
 
 Ketentuan:
 - Minggu 8 = UTS, minggu 16 = UAS. Minggu lain diisi Sub-CPMK secara berurutan.
@@ -197,191 +197,171 @@ Ketentuan:
 
 CPMK:
 {
-  "mata_kuliah": "Data Mining",
+  "mata_kuliah": "Jaringan Komputer",
   "cpmk": [
     {
       "kode": "CPMK-1",
-      "rumusan": "Menganalisis tahapan pra-pemrosesan data dan algoritma data mining yang tepat untuk penyelesaian masalah berbasis data organisasi.",
+      "rumusan": "Menganalisis prinsip kerja model arsitektur jaringan berlapis (OSI dan TCP/IP) serta protokol komunikasi data pada sistem komputasi.",
       "cpl_terkait": [
         "CPL03"
       ],
       "level_bloom": "C4",
-      "kata_kerja": "Menganalisis"
+      "kata_kerja": "menganalisis"
     },
     {
       "kode": "CPMK-2",
-      "rumusan": "Mengimplementasikan metode kecerdasan artifisial dan penambangan data seperti klasifikasi, klasterisasi, dan asosiasi pada dataset terstruktur maupun semi-terstruktur.",
-      "cpl_terkait": [
-        "CPL03",
-        "CPL08"
-      ],
-      "level_bloom": "C3",
-      "kata_kerja": "Mengimplementasikan"
-    },
-    {
-      "kode": "CPMK-3",
-      "rumusan": "Mengevaluasi performa model data mining menggunakan metrik validasi yang relevan guna memastikan keandalan pola data yang dihasilkan.",
+      "rumusan": "Mengimplementasikan skema pengalamatan logika (IPv4/IPv6, subnetting) dan algoritma perutean dinamis pada infrastruktur jaringan organisasi.",
       "cpl_terkait": [
         "CPL03"
       ],
-      "level_bloom": "C5",
-      "kata_kerja": "Mengevaluasi"
+      "level_bloom": "C3",
+      "kata_kerja": "mengimplementasikan"
+    },
+    {
+      "kode": "CPMK-3",
+      "rumusan": "Merancang arsitektur jaringan komputer lokal dan terdistribusi yang aman serta skalabel untuk mendukung ekosistem aplikasi multiplatform.",
+      "cpl_terkait": [
+        "CPL05"
+      ],
+      "level_bloom": "C6",
+      "kata_kerja": "merancang"
     },
     {
       "kode": "CPMK-4",
-      "rumusan": "Membangun solusi model penambangan data cerdas untuk memecahkan persoalan komputasi nyata pada sektor wilayah pesisir dan pedesaan.",
+      "rumusan": "Mengevaluasi kinerja transmisi data dan keandalan koneksi jaringan multiplatform berbasis parameter Quality of Service (QoS).",
       "cpl_terkait": [
-        "CPL08"
+        "CPL05"
       ],
-      "level_bloom": "C6",
-      "kata_kerja": "Membangun"
+      "level_bloom": "C5",
+      "kata_kerja": "mengevaluasi"
     }
   ],
-  "catatan_revisi": "Perumusan CPMK telah diselaraskan dengan kaidah OBE dan KKNI level 6 dengan mengganti kata kerja tidak terukur (seperti 'memahami konsep data mining') menjadi kata kerja operasional terukur (C3-C6: Menganalisis, Mengimplementasikan, Mengevaluasi, Membangun). Setiap CPMK telah dipetakan secara terukur ke CPL03 dan CPL08 serta mengintegrasikan keunggulan lokal pesisir dan pedesaan sesuai visi kurikulum UHO 2026."
+  "catatan_revisi": "Menghilangkan kata kerja tidak terukur (seperti 'memahami konsep jaringan' pada RPS lama) dan menggantinya dengan kata kerja operasional Bloom level C3-C6 sesuai kualifikasi KKNI Level 6 untuk mata kuliah 4 SKS, serta memastikan keterikatan eksplisit terhadap CPL03 dan CPL05."
 }
 
 SUB-CPMK:
 {
-  "mata_kuliah": "Data Mining",
+  "mata_kuliah": "Jaringan Komputer",
   "sub_cpmk": [
     {
       "kode": "Sub-CPMK-1",
-      "rumusan": "Menjelaskan konsep dasar penambangan data, tahapan siklus hidup KDD/CRISP-DM, serta karakteristik tipe data dalam organisasi.",
+      "rumusan": "Menjelaskan prinsip transmisi data, topologi jaringan, serta fungsi lapisan fisik dan data link pada sistem komputasi.",
       "cpmk_terkait": "CPMK-1",
       "level_bloom": "C2",
       "indikator": [
-        "Ketepatan menjelaskan definisi dan perbedaan penambangan data dengan basis data transaksional",
-        "Ketepatan menguraikan fase-fase dalam metodologi CRISP-DM dan KDD"
+        "Ketepatan menjelaskan karakteristik transmisi sinyal dan media kabel maupun nirkabel.",
+        "Ketepatan menguraikan teknik framing serta deteksi galat (error detection) pada data link layer."
       ]
     },
     {
       "kode": "Sub-CPMK-2",
-      "rumusan": "Menerapkan teknik pembersihan data, penanganan nilai hilang (missing values), dan deteksi pencilan (outliers) pada dataset mentah.",
+      "rumusan": "Menghitung parameter framing, efisiensi transmisi, dan mekanisme flow control pada lapisan komunikasi data.",
       "cpmk_terkait": "CPMK-1",
       "level_bloom": "C3",
       "indikator": [
-        "Ketepatan menangani missing values dan data terdistorsi menggunakan teknik imputasi yang sesuai",
-        "Kesesuaian penggunaan metode statistika dalam mendeteksi dan mengeliminasi data pencilan"
+        "Ketepatan menghitung efisiensi throughput dan utilisasi kanal menggunakan metode sliding window.",
+        "Ketepatan mendemonstrasikan proses enkapsulasi dan dekapsulasi paket data protokol TCP/IP."
       ]
     },
     {
       "kode": "Sub-CPMK-3",
-      "rumusan": "Menganalisis hasil transformasi data, penskalaan fitur, dan reduksi dimensionalitas untuk optimalisasi dataset organisasi.",
+      "rumusan": "Menganalisis perbedaan fungsional protokol lapisan transport (TCP dan UDP) serta protokol aplikasi utama (HTTP, DNS, DHCP) dalam pertukaran pesan jaringan.",
       "cpmk_terkait": "CPMK-1",
       "level_bloom": "C4",
       "indikator": [
-        "Ketajaman analisis efektivitas reduksi dimensi menggunakan metode seleksi fitur atau PCA",
-        "Ketepatan memilih strategi normalisasi dan standardisasi atribut numerik maupun kategorikal"
+        "Ketepatan membedakan mekanisme connection-oriented dan connectionless pada lalu lintas data.",
+        "Ketepatan menganalisis alur pesan protokol aplikasi melalui packet inspection tool."
       ]
     },
     {
       "kode": "Sub-CPMK-4",
-      "rumusan": "Mengimplementasikan aturan asosiasi menggunakan algoritma Apriori dan FP-Growth pada dataset transaksi.",
+      "rumusan": "Mengkalkulasi alokasi pengalamatan IPv4 menggunakan metode Variable Length Subnet Masking (VLSM) dan Classless Inter-Domain Routing (CIDR).",
       "cpmk_terkait": "CPMK-2",
       "level_bloom": "C3",
       "indikator": [
-        "Kebenaran sintaks dan alur program algoritma penambangan pola frekuensi tinggi",
-        "Ketepatan penentuan nilai ambang minimum support, confidence, dan lift ratio"
+        "Ketepatan menghitung subnet mask, network ID, broadcast address, dan rentang alamat host yang valid.",
+        "Ketepatan menyusun skema hierarki pengalamatan VLSM yang efisien dan bebas tumpang tindih (overlap)."
       ]
     },
     {
       "kode": "Sub-CPMK-5",
-      "rumusan": "Mengimplementasikan algoritma klasifikasi berbasis pohon keputusan (Decision Tree) dan Bayesian (Naïve Bayes) pada dataset terstruktur.",
+      "rumusan": "Mengonfigurasi skema pengalamatan IPv6 baik secara statis maupun Stateless Address Autoconfiguration (SLAAC) pada antarmuka jaringan.",
       "cpmk_terkait": "CPMK-2",
       "level_bloom": "C3",
       "indikator": [
-        "Keberhasilan pembentukan model klasifikasi pohon keputusan dan Naïve Bayes",
-        "Ketepatan manipulasi variabel target dan fitur prediktor dalam lingkungan pemrograman data science"
+        "Ketepatan menyusun struktur notasi pengalamatan global unicast dan link-local IPv6.",
+        "Keberhasilan penerapan autokonfigurasi alamat IPv6 antar host dan router."
       ]
     },
     {
       "kode": "Sub-CPMK-6",
-      "rumusan": "Mengimplementasikan algoritma klasifikasi berbasis jarak dan margin (K-Nearest Neighbor dan Support Vector Machine) pada dataset multi-kelas.",
+      "rumusan": "Mengimplementasikan perutean statis (static routing) dan default routing pada topologi jaringan multi-router.",
       "cpmk_terkait": "CPMK-2",
       "level_bloom": "C3",
       "indikator": [
-        "Kesesuaian pemilihan parameter k dan fungsi kernel pada model klasifikasi",
-        "Keberhasilan proses pelatihan serta pengujian model terhadap dataset tabular"
+        "Ketepatan menyusun tabel perutean statis untuk menghubungkan segmen jaringan yang berbeda.",
+        "Keberhasilan pengujian konektivitas antarnode menggunakan utilitas ping dan traceroute."
       ]
     },
     {
       "kode": "Sub-CPMK-7",
-      "rumusan": "Mengimplementasikan algoritma klasterisasi berbasis partisi (K-Means) dan hierarki (Hierarchical Clustering) pada data tanpa label.",
+      "rumusan": "Mengonfigurasi protokol perutean dinamis Open Shortest Path First (OSPF) untuk pertukaran rute otomatis dalam Autonomous System.",
       "cpmk_terkait": "CPMK-2",
       "level_bloom": "C3",
       "indikator": [
-        "Ketepatan penentuan jumlah klaster optimal menggunakan metode Elbow atau Dendrogram",
-        "Keberhasilan pengelompokan entitas data ke dalam segmen klaster yang homogen"
+        "Ketepatan menetapkan parameter area, wildcard mask, dan metric cost pada router OSPF.",
+        "Keberhasilan verifikasi konvergensi tabel rute saat terjadi perubahan status link antarmuka."
       ]
     },
     {
       "kode": "Sub-CPMK-8",
-      "rumusan": "Mengimplementasikan teknik ekstraksi fitur dan penambangan data pada dataset semi-terstruktur seperti teks dokumen atau ulasan daring.",
-      "cpmk_terkait": "CPMK-2",
+      "rumusan": "Mengimplementasikan segmentasi jaringan logis dengan Virtual Local Area Network (VLAN) dan perutean antar-VLAN (inter-VLAN routing).",
+      "cpmk_terkait": "CPMK-3",
       "level_bloom": "C3",
       "indikator": [
-        "Ketepatan penerapan tahapan text pre-processing (tokenizing, filtering, stemming)",
-        "Keberhasilan ekstraksi bobot kata menggunakan TF-IDF untuk klasifikasi teks"
+        "Keberhasilan konfigurasi port access dan trunking IEEE 802.1Q pada perangkat switch.",
+        "Keberhasilan menghubungkan subnet antar-VLAN melalui mekanisme router-on-a-stick atau multilayer switch."
       ]
     },
     {
       "kode": "Sub-CPMK-9",
-      "rumusan": "Menguji keandalan model penambangan data menggunakan teknik validasi silang (k-fold cross validation) dan stratifikasi partisi data.",
+      "rumusan": "Menerapkan mekanisme pengamanan akses dengan Access Control List (ACL) dan translasi alamat menggunakan Network Address Translation (NAT).",
       "cpmk_terkait": "CPMK-3",
-      "level_bloom": "C4",
+      "level_bloom": "C3",
       "indikator": [
-        "Kebenaran prosedur pembagian dataset latih dan dataset uji",
-        "Ketepatan interpretasi variansi hasil pelatihan model antar-fold validasi silang"
+        "Keberhasilan konfigurasi filtering lalu lintas paket data menggunakan standard dan extended ACL.",
+        "Ketepatan implementasi static, dynamic, dan Port Address Translation (PAT) untuk mengamankan koneksi keluar."
       ]
     },
     {
       "kode": "Sub-CPMK-10",
-      "rumusan": "Mengevaluasi kinerja model klasifikasi dan klasterisasi menggunakan metrik confusion matrix, ROC-AUC, dan silhouette coefficient.",
+      "rumusan": "Merancang cetak biru arsitektur jaringan lokal dan terdistribusi yang aman serta skalabel untuk mendukung ekosistem aplikasi multiplatform.",
       "cpmk_terkait": "CPMK-3",
-      "level_bloom": "C5",
+      "level_bloom": "C6",
       "indikator": [
-        "Ketepatan evaluasi metrik akurasi, presisi, recall, dan F1-Score pada kasus data tidak seimbang (imbalanced data)",
-        "Ketajaman penilaian kualitas separasi klaster berdasarkan nilai silhouette coefficient"
+        "Kelengkapan visualisasi topologi fisik dan logis berbasis model hierarki tiga lapis (core, distribution, access).",
+        "Ketepatan estimasi alokasi perangkat, redundansi tautan, dan kapasitas bandwidth.",
+        "Kesesuaian penerapan parameter keamanan jaringan perimeter terhadap kebutuhan platform terdistribusi."
       ]
     },
     {
       "kode": "Sub-CPMK-11",
-      "rumusan": "Menganalisis karakteristik permasalahan komputasi berbasis data pada sektor kelautan, perikanan, atau pertanian pedesaan.",
+      "rumusan": "Mengukur parameter Quality of Service (throughput, delay, jitter, dan packet loss) pada lalu lintas transmisi jaringan multiplatform.",
       "cpmk_terkait": "CPMK-4",
       "level_bloom": "C4",
       "indikator": [
-        "Ketepatan identifikasi variabel lingkungan pesisir dan komoditas pedesaan sebagai input penambangan data",
-        "Ketajaman perumusan masalah riil masyarakat lokal yang relevan dengan metode data mining"
+        "Keberhasilan penangkapan data trafik transmisi menggunakan packet analyzer (Wireshark/iPerf).",
+        "Ketepatan kalkulasi nilai numerik throughput, end-to-end delay, variasi jitter, dan rasio kehilangan paket."
       ]
     },
     {
       "kode": "Sub-CPMK-12",
-      "rumusan": "Merancang skema alur pemodelan data mining cerdas yang terintegrasi untuk kasus spesifik wilayah pesisir dan pedesaan.",
+      "rumusan": "Mengevaluasi keandalan koneksi jaringan dan kesesuaian parameter Quality of Service terhadap standar performa layanan aplikasi.",
       "cpmk_terkait": "CPMK-4",
-      "level_bloom": "C6",
+      "level_bloom": "C5",
       "indikator": [
-        "Kelengkapan diagram alur arsitektur mulai dari akuisisi data wilayah hingga model prediktif",
-        "Kesesuaian justifikasi pemilihan algoritma kecerdasan artifisial terhadap karakteristik data lokal"
-      ]
-    },
-    {
-      "kode": "Sub-CPMK-13",
-      "rumusan": "Membangun prototipe model penambangan data cerdas berbasis studi kasus riil wilayah pesisir dan pedesaan.",
-      "cpmk_terkait": "CPMK-4",
-      "level_bloom": "C6",
-      "indikator": [
-        "Keberhasilan kode program dalam memproses dataset riil lokal hingga menghasilkan prediksi/pola",
-        "Kinerja prototipe model yang memenuhi ambang batas toleransi metrik evaluasi"
-      ]
-    },
-    {
-      "kode": "Sub-CPMK-14",
-      "rumusan": "Mengembangkan laporan portofolio dan visualisasi pola hasil penambangan data untuk rekomendasi kebijakan sektor pesisir dan pedesaan.",
-      "cpmk_terkait": "CPMK-4",
-      "level_bloom": "C6",
-      "indikator": [
-        "Kualitas visualisasi dasbor atau grafik wawasan pola data yang mudah diinterpretasikan oleh pemangku kepentingan",
-        "Kelengkapan dan kerapian laporan proyek ilmiah sesuai kaidah saintifik serta etika komputasi"
+        "Ketepatan membandingkan hasil pengukuran performa aktual terhadap standar acuan baku (seperti standarisasi ITU-T/TIPHON).",
+        "Ketajaman rekomendasi teknis optimasi jaringan dan alokasi bandwidth untuk mengatasi degradasi transmisi data."
       ]
     }
   ]

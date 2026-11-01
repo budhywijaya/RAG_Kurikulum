@@ -15,7 +15,7 @@
         <div class="langkah"><div class="judul">1 · Unggah</div><div class="kecil muted">Dokumen kurikulum utuh (.pdf/.md/.txt). Disimpan di <code>dokumen/{{ config('rag.folder_sumber') }}/</code>, tidak dibaca langsung oleh RAG.</div></div>
         <div class="langkah"><div class="judul">2 · Pilih halaman</div><div class="kecil muted">Halaman yang memuat kode PL/CPL/BK/MK/CPMK dipilih otomatis tanpa Gemini. Perkiraan token tampil langsung.</div></div>
         <div class="langkah"><div class="judul">3 · Ekstrak</div><div class="kecil muted">Hanya halaman terpilih dikirim ke Gemini, sekali saja. Bisa diuji coba dulu tanpa Gemini.</div></div>
-        <div class="langkah"><div class="judul">4 · Review &amp; terapkan</div><div class="kecil muted">Periksa dan revisi hasilnya, lalu simpan sebagai acuan, dokumen RAG, atau hasil Tahap 1/2.</div></div>
+        <div class="langkah"><div class="judul">4 · Review &amp; terapkan</div><div class="kecil muted">Periksa dan revisi hasilnya, lalu simpan sebagai Landasan Kurikulum, Referensi Pendukung, atau hasil Tahap 1/2.</div></div>
     </div>
 </div>
 

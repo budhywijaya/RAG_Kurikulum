@@ -9,9 +9,9 @@ rag_kurikulum/
 ├── rag_kurikulum.py        skrip utama
 ├── requirements.txt
 ├── dokumen/
-│   ├── acuan/              dokumen acuan tetap, dimasukkan UTUH ke prompt
+│   ├── landasan_kurikulum/  Landasan Kurikulum, dimasukkan UTUH ke prompt
 │   │                       (SN-Dikti, KKNI, panduan OBE, profil lulusan, daftar MK)
-│   └── rps_lama/           dokumen yang banyak, diambil lewat RAG
+│   └── referensi_pendukung/ Referensi Pendukung, diambil lewat RAG
 │                           (RPS lama, kurikulum lama, contoh prodi lain)
 ├── index/                  (dibuat otomatis) vektor embedding
 └── output/                 (dibuat otomatis) hasil tiap tahap .json + .md + prompt
@@ -19,6 +19,10 @@ rag_kurikulum/
 
 Dokumen di folder `dokumen/` saat ini adalah **contoh fiktif**. Ganti dengan dokumen asli
 prodi Anda. Format yang didukung: `.md`, `.txt`, `.pdf`.
+
+**Kompatibilitas instalasi lama:** untuk setiap kategori, runtime memilih folder baru jika ada;
+jika belum ada, runtime memakai folder lama (`dokumen/acuan/` atau `dokumen/rps_lama/`).
+Jangan menaruh dokumen di kedua nama sekaligus; folder lama tidak digabung dengan folder baru.
 
 ## Persiapan
 
@@ -36,7 +40,7 @@ set GEMINI_API_KEY=isi_key_anda           # Windows CMD
 ## Menjalankan (bertahap)
 
 ```bash
-python rag_kurikulum.py index                          # sekali, atau setiap dokumen rps_lama berubah
+python rag_kurikulum.py index                          # sekali, atau setiap Referensi Pendukung berubah
 python rag_kurikulum.py cpl                            # tahap 1: CPL dari profil lulusan
 python rag_kurikulum.py pemetaan                       # tahap 2: matriks CPL x mata kuliah
 python rag_kurikulum.py cpmk    --mk "Basis Data"      # tahap 3

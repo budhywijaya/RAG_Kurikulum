@@ -1,0 +1,1 @@
+<span class="lencana {{ in_array($r['status'], ['direview', 'final']) ? 'ok' : 'warn' }}" title="{{ $r['label'] }}">{{ $r['status'] === 'draf' ? 'Draf' : ($r['status'] === 'usang' ? 'Sumber berubah' : $r['label']) }}</span>

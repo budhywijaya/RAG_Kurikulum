@@ -5,6 +5,7 @@ namespace App\Jobs;
 use App\Models\Run;
 use App\Services\Pengaturan;
 use App\Services\Rag;
+use App\Services\ReviewHasil;
 use App\Services\Sandbox;
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
@@ -48,6 +49,9 @@ class JalankanTahap implements ShouldQueue
                 ."[uji coba] Gemini tidak dipanggil; hasil asli di output/ dan index/ tidak diubah.\n";
         } else {
             $folderKerja = $rag->base();
+            if (! in_array($run->tahap, ['index', 'ekstrak'])) {
+                (new ReviewHasil($rag))->sebelumPerubahan();
+            }
             $catatan = $this->cadangkanHasil($rag);
         }
 
@@ -83,6 +87,9 @@ class JalankanTahap implements ShouldQueue
                 $tulis();
             });
 
+        if ($hasil->successful() && ! $run->dry_run && ! in_array($run->tahap, ['index', 'ekstrak'])) {
+            (new ReviewHasil($rag))->catatDraf(Rag::namaHasil($run->tahap, $run->mk));
+        }
         $log .= "\n[proses selesai dengan kode {$hasil->exitCode()}]\n";
         $run->forceFill([
             'log' => $log,

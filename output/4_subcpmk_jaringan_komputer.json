@@ -1,0 +1,126 @@
+{
+  "mata_kuliah": "Jaringan Komputer",
+  "sub_cpmk": [
+    {
+      "kode": "Sub-CPMK-1",
+      "rumusan": "Menjelaskan prinsip transmisi data, topologi jaringan, serta fungsi lapisan fisik dan data link pada sistem komputasi.",
+      "cpmk_terkait": "CPMK-1",
+      "level_bloom": "C2",
+      "indikator": [
+        "Ketepatan menjelaskan karakteristik transmisi sinyal dan media kabel maupun nirkabel.",
+        "Ketepatan menguraikan teknik framing serta deteksi galat (error detection) pada data link layer."
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-2",
+      "rumusan": "Menghitung parameter framing, efisiensi transmisi, dan mekanisme flow control pada lapisan komunikasi data.",
+      "cpmk_terkait": "CPMK-1",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan menghitung efisiensi throughput dan utilisasi kanal menggunakan metode sliding window.",
+        "Ketepatan mendemonstrasikan proses enkapsulasi dan dekapsulasi paket data protokol TCP/IP."
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-3",
+      "rumusan": "Menganalisis perbedaan fungsional protokol lapisan transport (TCP dan UDP) serta protokol aplikasi utama (HTTP, DNS, DHCP) dalam pertukaran pesan jaringan.",
+      "cpmk_terkait": "CPMK-1",
+      "level_bloom": "C4",
+      "indikator": [
+        "Ketepatan membedakan mekanisme connection-oriented dan connectionless pada lalu lintas data.",
+        "Ketepatan menganalisis alur pesan protokol aplikasi melalui packet inspection tool."
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-4",
+      "rumusan": "Mengkalkulasi alokasi pengalamatan IPv4 menggunakan metode Variable Length Subnet Masking (VLSM) dan Classless Inter-Domain Routing (CIDR).",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan menghitung subnet mask, network ID, broadcast address, dan rentang alamat host yang valid.",
+        "Ketepatan menyusun skema hierarki pengalamatan VLSM yang efisien dan bebas tumpang tindih (overlap)."
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-5",
+      "rumusan": "Mengonfigurasi skema pengalamatan IPv6 baik secara statis maupun Stateless Address Autoconfiguration (SLAAC) pada antarmuka jaringan.",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan menyusun struktur notasi pengalamatan global unicast dan link-local IPv6.",
+        "Keberhasilan penerapan autokonfigurasi alamat IPv6 antar host dan router."
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-6",
+      "rumusan": "Mengimplementasikan perutean statis (static routing) dan default routing pada topologi jaringan multi-router.",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan menyusun tabel perutean statis untuk menghubungkan segmen jaringan yang berbeda.",
+        "Keberhasilan pengujian konektivitas antarnode menggunakan utilitas ping dan traceroute."
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-7",
+      "rumusan": "Mengonfigurasi protokol perutean dinamis Open Shortest Path First (OSPF) untuk pertukaran rute otomatis dalam Autonomous System.",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan menetapkan parameter area, wildcard mask, dan metric cost pada router OSPF.",
+        "Keberhasilan verifikasi konvergensi tabel rute saat terjadi perubahan status link antarmuka."
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-8",
+      "rumusan": "Mengimplementasikan segmentasi jaringan logis dengan Virtual Local Area Network (VLAN) dan perutean antar-VLAN (inter-VLAN routing).",
+      "cpmk_terkait": "CPMK-3",
+      "level_bloom": "C3",
+      "indikator": [
+        "Keberhasilan konfigurasi port access dan trunking IEEE 802.1Q pada perangkat switch.",
+        "Keberhasilan menghubungkan subnet antar-VLAN melalui mekanisme router-on-a-stick atau multilayer switch."
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-9",
+      "rumusan": "Menerapkan mekanisme pengamanan akses dengan Access Control List (ACL) dan translasi alamat menggunakan Network Address Translation (NAT).",
+      "cpmk_terkait": "CPMK-3",
+      "level_bloom": "C3",
+      "indikator": [
+        "Keberhasilan konfigurasi filtering lalu lintas paket data menggunakan standard dan extended ACL.",
+        "Ketepatan implementasi static, dynamic, dan Port Address Translation (PAT) untuk mengamankan koneksi keluar."
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-10",
+      "rumusan": "Merancang cetak biru arsitektur jaringan lokal dan terdistribusi yang aman serta skalabel untuk mendukung ekosistem aplikasi multiplatform.",
+      "cpmk_terkait": "CPMK-3",
+      "level_bloom": "C6",
+      "indikator": [
+        "Kelengkapan visualisasi topologi fisik dan logis berbasis model hierarki tiga lapis (core, distribution, access).",
+        "Ketepatan estimasi alokasi perangkat, redundansi tautan, dan kapasitas bandwidth.",
+        "Kesesuaian penerapan parameter keamanan jaringan perimeter terhadap kebutuhan platform terdistribusi."
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-11",
+      "rumusan": "Mengukur parameter Quality of Service (throughput, delay, jitter, dan packet loss) pada lalu lintas transmisi jaringan multiplatform.",
+      "cpmk_terkait": "CPMK-4",
+      "level_bloom": "C4",
+      "indikator": [
+        "Keberhasilan penangkapan data trafik transmisi menggunakan packet analyzer (Wireshark/iPerf).",
+        "Ketepatan kalkulasi nilai numerik throughput, end-to-end delay, variasi jitter, dan rasio kehilangan paket."
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-12",
+      "rumusan": "Mengevaluasi keandalan koneksi jaringan dan kesesuaian parameter Quality of Service terhadap standar performa layanan aplikasi.",
+      "cpmk_terkait": "CPMK-4",
+      "level_bloom": "C5",
+      "indikator": [
+        "Ketepatan membandingkan hasil pengukuran performa aktual terhadap standar acuan baku (seperti standarisasi ITU-T/TIPHON).",
+        "Ketajaman rekomendasi teknis optimasi jaringan dan alokasi bandwidth untuk mengatasi degradasi transmisi data."
+      ]
+    }
+  ]
+}

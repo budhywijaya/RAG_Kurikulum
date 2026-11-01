@@ -1,0 +1,146 @@
+{
+  "mata_kuliah": "Computer Vision",
+  "sub_cpmk": [
+    {
+      "kode": "Sub-CPMK-1",
+      "rumusan": "Menjelaskan konsep pembentukan citra digital, proyeksi geometri kamera, dan representasi piksel visual dalam sistem visi komputer.",
+      "cpmk_terkait": "CPMK-1",
+      "level_bloom": "C2",
+      "indikator": [
+        "Ketepatan menjelaskan parameter intrinsik dan ekstrinsik pembentukan citra pada model kamera lubang jarum (pinhole camera)",
+        "Ketepatan menguraikan representasi matriks citra dan kanal warna dalam pemrosesan visual"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-2",
+      "rumusan": "Menerapkan operasi penapisan spasial dan morfologi citra untuk peningkatan kualitas data visual.",
+      "cpmk_terkait": "CPMK-1",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan menerapkan filter konvolusi spasial untuk reduksi derau dan penajaman citra",
+        "Kesesuaian penerapan operasi morfologi dalam menyempurnakan struktur biner citra"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-3",
+      "rumusan": "Mengekstraksi fitur visual dasar meliputi tepi, sudut, dan deskriptor lokal pada citra digital.",
+      "cpmk_terkait": "CPMK-1",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan mengekstraksi kontur dan tepi citra menggunakan detektor gradien",
+        "Keberhasilan menghitung deskriptor fitur lokal (seperti SIFT, ORB, atau HOG) pada pasangan citra"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-4",
+      "rumusan": "Menganalisis efektivitas representasi fitur visual klasik dibandingkan representasi fitur berbasis Convolutional Neural Network.",
+      "cpmk_terkait": "CPMK-1",
+      "level_bloom": "C4",
+      "indikator": [
+        "Ketepatan membedakan karakteristik representasi hand-crafted features dengan deep features",
+        "Ketajaman analisis kekuatan dan kelemahan representasi fitur pada variasi skala dan rotasi objek"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-5",
+      "rumusan": "Mengimplementasikan teknik segmentasi citra semantik dan berbasis ambang batas untuk pemisahan objek dari latar belakang.",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan menerapkan metode thresholding adaptif dan segmentasi berbasis klasterisasi piksel",
+        "Kesesuaian implementasi arsitektur segmentasi semantik untuk menghasilkan mask objek yang presisi"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-6",
+      "rumusan": "Mengimplementasikan arsitektur deep learning untuk melokalisasi dan mengklasifikasikan objek pada citra digital.",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan menyusun pipeline inferensi model deteksi objek satu tahap atau dua tahap (seperti keluarga YOLO atau Faster R-CNN)",
+        "Keberhasilan menghasilkan bounding box dan label kelas objek yang sesuai pada citra uji"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-7",
+      "rumusan": "Mengimplementasikan algoritma penjejakan visual (visual object tracking) pada data runtun waktu video.",
+      "cpmk_terkait": "CPMK-2",
+      "level_bloom": "C3",
+      "indikator": [
+        "Ketepatan menerapkan estimasi optical flow untuk melacak pergerakan elemen visual",
+        "Keberhasilan memelihara identitas objek bergerak (trajectory tracking) di sepanjang frame video"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-8",
+      "rumusan": "Mendiagnosis galat dan keterbatasan model visi komputer pada dataset uji dengan gangguan visual lingkungan.",
+      "cpmk_terkait": "CPMK-3",
+      "level_bloom": "C4",
+      "indikator": [
+        "Ketepatan memetakan pola false positive dan false negative berdasarkan confusion matrix",
+        "Ketajaman identifikasi faktor degradasi performa akibat perubahan iluminasi, oklusi, dan kekaburan visual"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-9",
+      "rumusan": "Menilai performa kuantitatif model visi komputer menggunakan metrik standar evaluasi deteksi dan segmentasi.",
+      "cpmk_terkait": "CPMK-3",
+      "level_bloom": "C5",
+      "indikator": [
+        "Ketepatan menghitung metrik Intersection over Union (IoU) dan mean Average Precision (mAP)",
+        "Objektivitas justifikasi keunggulan model berdasarkan trade-off kurva Precision-Recall"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-10",
+      "rumusan": "Mengevaluasi kelayakan efisiensi komputasi model visi komputer terhadap batasan latensi perangkat komputasi target organisasi.",
+      "cpmk_terkait": "CPMK-3",
+      "level_bloom": "C5",
+      "indikator": [
+        "Ketepatan mengukur frame per second (FPS), throughput inferensi, dan konsumsi memori model",
+        "Ketepatan rekomendasi optimasi model (kuantisasi atau pruning) untuk deployment pada perangkat keras terbatas"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-11",
+      "rumusan": "Menganalisis kebutuhan komputasi visi untuk penanganan isu spesifik di wilayah pesisir dan pedesaan.",
+      "cpmk_terkait": "CPMK-4",
+      "level_bloom": "C4",
+      "indikator": [
+        "Ketepatan mengidentifikasi karakteristik data visual lapangan (misalnya citra perairan keruh, vegetasi pertanian pedesaan, atau kapal nelayan)",
+        "Ketepatan merumuskan spesifikasi fungsional sistem visi komputer berbasis kondisi lokalitas wilayah"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-12",
+      "rumusan": "Merancang alur pipa pemrosesan data visual dari tahap pra-pemrosesan hingga inferensi untuk kasus pesisir dan pedesaan.",
+      "cpmk_terkait": "CPMK-4",
+      "level_bloom": "C6",
+      "indikator": [
+        "Kerapian rancangan diagram arsitektur sistem pipeline computer vision end-to-end",
+        "Ketepatan pemilihan strategi augmentasi citra yang merepresentasikan variasi medan pesisir dan pedesaan"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-13",
+      "rumusan": "Membangun purwarupa sistem visi komputer cerdas untuk menyelesaikan studi kasus nyata pada sektor pesisir atau pedesaan.",
+      "cpmk_terkait": "CPMK-4",
+      "level_bloom": "C6",
+      "indikator": [
+        "Keberhasilan mengintegrasikan model deteksi/segmentasi ke dalam modul aplikasi fungsional",
+        "Ketepatan sistem dalam menghasilkan inferensi akurat terhadap data uji kontekstual pesisir atau pedesaan",
+        "Kerapian struktur kode program dan dokumentasi teknis sistem perangkat lunak"
+      ]
+    },
+    {
+      "kode": "Sub-CPMK-14",
+      "rumusan": "Mengembangkan antarmuka interaktif dan pelaporan analitik berbasis komputasi visual untuk pengguna akhir di sektor pesisir dan pedesaan.",
+      "cpmk_terkait": "CPMK-4",
+      "level_bloom": "C6",
+      "indikator": [
+        "Keberhasilan menyajikan visualisasi hasil deteksi/pelacakan secara informatif dan responsif",
+        "Kesesuaian fungsi interaksi aplikasi terhadap kebutuhan praktis pemangku kepentingan masyarakat pesisir atau pedesaan"
+      ]
+    }
+  ]
+}

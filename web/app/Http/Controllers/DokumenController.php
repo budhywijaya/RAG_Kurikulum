@@ -11,7 +11,7 @@ class DokumenController extends Controller
     public function index(Rag $rag)
     {
         $folder = collect(config('rag.folder_dokumen'))
-            ->map(fn ($label, $kunci) => ['label' => $label, 'file' => $rag->daftarDokumen($kunci)]);
+            ->map(fn ($label, $kunci) => ['label' => $label, 'path' => $rag->folderDokumenRelatif($kunci), 'file' => $rag->daftarDokumen($kunci)]);
 
         return view('dokumen.index', ['folder' => $folder, 'index' => $rag->statusIndex()]);
     }
@@ -19,12 +19,13 @@ class DokumenController extends Controller
     public function store(Request $request, Rag $rag)
     {
         $request->validate([
-            'folder' => 'required|in:'.implode(',', array_keys(config('rag.folder_dokumen'))),
+            'folder' => 'required|in:'.implode(',', array_merge(array_keys(config('rag.folder_dokumen')), array_keys(Rag::ALIAS_FOLDER_DOKUMEN))),
             'file' => 'required|array|min:1',
             'file.*' => 'file|max:51200',
         ]);
 
-        $tujuan = $rag->folderDokumen($request->folder);
+        $folder = Rag::ALIAS_FOLDER_DOKUMEN[$request->folder] ?? $request->folder;
+        $tujuan = $rag->folderDokumen($folder);
         File::ensureDirectoryExists($tujuan);
 
         foreach ($request->file('file') as $f) {
@@ -37,8 +38,8 @@ class DokumenController extends Controller
             $f->move($tujuan, $bersih);
         }
 
-        $pesan = count($request->file('file')).' dokumen diunggah ke '.$request->folder.'.';
-        if ($request->folder === 'rps_lama') {
+        $pesan = count($request->file('file')).' dokumen diunggah ke '.config("rag.folder_dokumen.$folder").'.';
+        if ($folder === 'referensi_pendukung') {
             $pesan .= ' Jalankan indexing ulang agar dokumen ikut diambil lewat RAG.';
         }
 
@@ -61,6 +62,8 @@ class DokumenController extends Controller
         abort_unless(File::exists($path), 404);
         File::delete($path);
 
-        return back()->with('sukses', "$nama dihapus dari $folder.");
+        $folder = Rag::ALIAS_FOLDER_DOKUMEN[$folder] ?? $folder;
+
+        return back()->with('sukses', "$nama dihapus dari ".config("rag.folder_dokumen.$folder").'.');
     }
 }

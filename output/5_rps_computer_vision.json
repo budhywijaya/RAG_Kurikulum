@@ -1,0 +1,160 @@
+{
+  "mata_kuliah": "Computer Vision",
+  "sks": 3,
+  "semester": 6,
+  "deskripsi": "Mata kuliah Computer Vision membekali mahasiswa dengan penguasaan teori, algoritma, dan aplikasi sistem penglihatan komputer. Cakupan materi meliputi pembentukan citra, operasi spasial, ekstraksi fitur visual klasik hingga representasi deep learning, segmentasi citra, deteksi objek, pelacakan visual, serta evaluasi metrik kinerja model. Pembelajaran diarahkan untuk menyelesaikan permasalahan nyata dengan fokus pada konteks wilayah pesisir, kelautan, dan pedesaan melalui pendekatan project-based learning.",
+  "pertemuan": [
+    {
+      "minggu": 1,
+      "sub_cpmk": "Sub-CPMK-1",
+      "materi": "Pengantar Computer Vision, model kamera lubang jarum (pinhole camera), proyeksi geometri, matriks citra, dan representasi kanal warna",
+      "metode_pembelajaran": "Kuliah interaktif, diskusi kelas, dan demonstrasi komputasi citra",
+      "pengalaman_belajar": "Mengkaji parameter kamera dan membedah struktur matriks citra digital dalam lingkungan pemrograman",
+      "bentuk_penilaian": "Kuis tertulis pemahaman konsep dasar",
+      "bobot_persen": 4.0
+    },
+    {
+      "minggu": 2,
+      "sub_cpmk": "Sub-CPMK-2",
+      "materi": "Penapisan spasial, konvolusi citra, reduksi derau (Gaussian/Median), penajaman citra, dan operasi morfologi (erosi, dilatasi, opening, closing)",
+      "metode_pembelajaran": "Contextual instruction dan praktikum mandiri terstruktur",
+      "pengalaman_belajar": "Mengimplementasikan fungsi konvolusi spasial dan operasi morfologi pada data visual terdegradasi",
+      "bentuk_penilaian": "Tes unjuk kerja praktikum pemrograman penapisan citra",
+      "bobot_persen": 4.0
+    },
+    {
+      "minggu": 3,
+      "sub_cpmk": "Sub-CPMK-3",
+      "materi": "Deteksi tepi (Sobel, Canny), deteksi sudut (Harris Corner), dan deskriptor fitur lokal (ORB, SIFT)",
+      "metode_pembelajaran": "Problem-based learning dan praktikum komputasi fitur",
+      "pengalaman_belajar": "Mengekstraksi titik kunci visual dan membandingkan kecocokan fitur pada pasangan citra dengan transformasi perspektif",
+      "bentuk_penilaian": "Penugasan terstruktur analisis ekstraksi fitur lokal",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 4,
+      "sub_cpmk": "Sub-CPMK-4",
+      "materi": "Representasi visual klasik (HOG, Bag of Visual Words) versus representasi berbasis Convolutional Neural Network (CNN)",
+      "metode_pembelajaran": "Case-based learning dan diskusi komparatif analitis",
+      "pengalaman_belajar": "Menganalisis ketahanan fitur hand-crafted versus deep features pada dataset dengan variasi iluminasi dan rotasi",
+      "bentuk_penilaian": "Tugas analisis komparatif performa representasi visual",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 5,
+      "sub_cpmk": "Sub-CPMK-5",
+      "materi": "Segmentasi ambang batas adaptif, segmentasi berbasis klasterisasi (K-Means), dan dasar segmentasi semantik (arsitektur U-Net)",
+      "metode_pembelajaran": "Kuliah pengantar dan hands-on lab pemrograman segmentasi",
+      "pengalaman_belajar": "Membangun alur segmentasi objek dan menghasilkan mask biner dari latar belakang kompleks",
+      "bentuk_penilaian": "Tes unjuk kerja implementasi algoritma segmentasi citra",
+      "bobot_persen": 6.0
+    },
+    {
+      "minggu": 6,
+      "sub_cpmk": "Sub-CPMK-6",
+      "materi": "Arsitektur deteksi objek deep learning (Single Shot vs Two Stage: YOLO dan Faster R-CNN), penyusunan bounding box, dan inferensi model",
+      "metode_pembelajaran": "Project-based learning dan workshop inferensi deep learning",
+      "pengalaman_belajar": "Menjalankan inferensi arsitektur deteksi objek pada data citra lingkungan maritim dan pertanian",
+      "bentuk_penilaian": "Unjuk kerja kode implementasi model deteksi objek",
+      "bobot_persen": 6.0
+    },
+    {
+      "minggu": 7,
+      "sub_cpmk": "Sub-CPMK-7",
+      "materi": "Visual Object Tracking, estimasi Optical Flow (Lucas-Kanade), dan algoritma pelacakan multi-objek (DeepSORT/ByteTrack)",
+      "metode_pembelajaran": "Demonstrasi berbasis laboratorium dan latihan terbimbing",
+      "pengalaman_belajar": "Mengembangkan modul penjejakan lintasan objek bergerak pada data runtun waktu video",
+      "bentuk_penilaian": "Tugas pemrograman pelacakan objek video visual",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 8,
+      "sub_cpmk": "UTS",
+      "materi": "Evaluasi pencapaian pembelajaran Sub-CPMK-1 hingga Sub-CPMK-7 (CPMK-1 dan CPMK-2)",
+      "metode_pembelajaran": "Ujian evaluasi tertulis dan ujian unjuk kerja terstruktur",
+      "pengalaman_belajar": "Menyelesaikan persoalan analisis citra dan implementasi algoritma visi komputer tingkat menengah",
+      "bentuk_penilaian": "Ujian Tengah Semester (gabungan tes tertulis dan kaji unjuk kerja kode)",
+      "bobot_persen": 15.0
+    },
+    {
+      "minggu": 9,
+      "sub_cpmk": "Sub-CPMK-8",
+      "materi": "Analisis galat model visi komputer, pemetaan Confusion Matrix, degradasi akibat oklusi, derau cuaca buruk, dan air keruh pesisir",
+      "metode_pembelajaran": "Case-based method dan diskusi kelompok diagnostik data",
+      "pengalaman_belajar": "Mendiagnosis faktor galat klasifikasi/lokalisasi pada dataset uji dengan gangguan visual spesifik medan pesisir",
+      "bentuk_penilaian": "Laporan studi kasus diagnosis galat sistem visi",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 10,
+      "sub_cpmk": "Sub-CPMK-9",
+      "materi": "Metrik kuantitatif evaluasi sistem visi komputer: IoU (Intersection over Union), Precision-Recall, mAP (mean Average Precision), dan F1-Score",
+      "metode_pembelajaran": "Problem-based learning dan analisis kalkulasi metrik empiris",
+      "pengalaman_belajar": "Menghitung dan mengevaluasi metrik IoU serta mAP untuk menilai performa detektor objek secara objektif",
+      "bentuk_penilaian": "Studi kasus evaluasi kuantitatif performa model",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 11,
+      "sub_cpmk": "Sub-CPMK-10",
+      "materi": "Kelayakan efisiensi komputasi inferensi, pengukuran Latensi (ms) dan Throughput (FPS), teknik optimasi model (pruning, quantisation ONNX/TensorRT)",
+      "metode_pembelajaran": "Hands-on profiling laboratorium dan diskusi optimasi komputasi",
+      "pengalaman_belajar": "Mengukur beban memori dan latensi model pada edge device serta menguji efektivitas kuantisasi",
+      "bentuk_penilaian": "Studi kasus penilaian kelayakan efisiensi komputasi model",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 12,
+      "sub_cpmk": "Sub-CPMK-11",
+      "materi": "Identifikasi persoalan visual terapan wilayah pesisir dan pedesaan (monitoring kapal nelayan, identifikasi mangrove, deteksi penyakit tanaman pedesaan)",
+      "metode_pembelajaran": "Project-based learning tahap investigasi lapangan dan forum diskusi",
+      "pengalaman_belajar": "Menelaah kebutuhan fungsional dan spesifikasi data visual untuk studi kasus nyata sektor pesisir atau pedesaan",
+      "bentuk_penilaian": "Laporan analisis kebutuhan proyek visi pesisir dan pedesaan",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 13,
+      "sub_cpmk": "Sub-CPMK-12",
+      "materi": "Perancangan alur pipa (pipeline) sistem visi komputer end-to-end: akusisi citra, augmentasi kondisi ekstrem, pra-pemrosesan, dan model inferensi",
+      "metode_pembelajaran": "Cooperative learning dan asistensi desain arsitektur proyek",
+      "pengalaman_belajar": "Menyusun diagram alur pipa dan spesifikasi modul pra-pemrosesan data visual wilayah pesisir dan pedesaan",
+      "bentuk_penilaian": "Dokumen rancangan arsitektur proyek (project design document)",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 14,
+      "sub_cpmk": "Sub-CPMK-13",
+      "materi": "Integrasi model visi komputer cerdas, fine-tuning model pada dataset lokal pesisir/pedesaan, dan deployment backend inferensi",
+      "metode_pembelajaran": "Project-based learning tahap implementasi terpandu",
+      "pengalaman_belajar": "Membangun purwarupa perangkat lunak visi komputer cerdas yang berfungsi penuh menggunakan data kontekstual lokal",
+      "bentuk_penilaian": "Penilaian kemajuan proyek dan unjuk kerja purwarupa fungsional",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 15,
+      "sub_cpmk": "Sub-CPMK-14",
+      "materi": "Pengembangan antarmuka pengguna interaktif, visualisasi analitik deteksi visual, dan pengujian penerimaan pengguna di sektor maritim/agrikultur",
+      "metode_pembelajaran": "Project presentation, simulasi interaktif, dan peer review",
+      "pengalaman_belajar": "Mengintegrasikan purwarupa model dengan dasbor interaktif dan memvalidasi kebergunaan sistem bagi pemangku kepentingan",
+      "bentuk_penilaian": "Presentasi dan unjuk kerja antarmuka sistem proyek akhir",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 16,
+      "sub_cpmk": "UAS",
+      "materi": "Evaluasi komprehensif purwarupa sistem visi komputer kontekstual pesisir dan pedesaan (CPMK-3 dan CPMK-4)",
+      "metode_pembelajaran": "Evaluasi proyek akhir (Project-Based Learning Showcase) dan penilaian portofolio",
+      "pengalaman_belajar": "Mendemonstrasikan purwarupa akhir sistem visi komputer lengkap, mempertanggungjawabkan kode, serta menyajikan laporan evaluasi komprehensif",
+      "bentuk_penilaian": "Penilaian produk proyek akhir (rubrik holistik proyek perangkat lunak dan laporan teknis)",
+      "bobot_persen": 15.0
+    }
+  ],
+  "referensi": [
+    "Gonzalez, R. C., & Woods, R. E. (2018). Digital Image Processing (4th ed.). Pearson.",
+    "Szeliski, R. (2022). Computer Vision: Algorithms and Applications (2nd ed.). Springer.",
+    "Forsyth, D. A., & Ponce, J. (2012). Computer Vision: A Modern Approach (2nd ed.). Pearson.",
+    "Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep Learning. MIT Press.",
+    "Bradski, G., & Kaehler, A. (2008). Learning OpenCV: Computer Vision with the OpenCV Library. O'Reilly Media.",
+    "Jocher, G., et al. (2023). Ultralytics YOLOv8 Documentation and Applied Vision Architectures. Ultralytics Inc."
+  ]
+}

@@ -3,14 +3,14 @@ Anda adalah konsultan kurikulum pendidikan tinggi Indonesia yang ahli
 Outcome-Based Education (OBE), SN-Dikti, dan KKNI.
 
 Aturan:
-1. Patuhi seluruh kaidah dalam DOKUMEN ACUAN di bawah. Jika ada pertentangan, DOKUMEN ACUAN menang.
+1. Patuhi seluruh kaidah dalam LANDASAN KURIKULUM di bawah. Jika ada pertentangan, LANDASAN KURIKULUM menang.
 2. Gunakan bahasa Indonesia akademik yang baku dan istilah resmi Dikti.
 3. Setiap rumusan capaian memakai SATU kata kerja operasional yang terukur (taksonomi Bloom revisi).
    Jangan memakai "memahami", "mengetahui", atau "menyadari".
 4. Jaga keselarasan: kode yang dirujuk harus benar-benar ada di data masukan.
 5. Jika informasi tidak cukup, tulis asumsi Anda di kolom alasan/catatan, jangan mengarang fakta.
 
-=== DOKUMEN ACUAN ===
+=== LANDASAN KURIKULUM ===
 --- 01_panduan_obe_ringkas.md ---
 # Ringkasan Panduan Penyusunan Kurikulum OBE (CONTOH)
 
@@ -183,10 +183,10 @@ CPL Sikap dan Keterampilan Umum dijabarkan dari SN-Dikti (S1 sampai S10, KU1 sam
 
 RPS memuat: identitas dan otorisasi MK; deskripsi singkat MK; CPL yang dibebankan; CPMK; Sub-CPMK; bahan kajian atau materi; bentuk dan metode pembelajaran; estimasi waktu (TM 50 menit, penugasan terstruktur 60 menit, belajar mandiri 60 menit per SKS per minggu); pengalaman belajar; kriteria, indikator, dan bobot penilaian; daftar referensi. Pembelajaran berpusat pada mahasiswa (Student Centered Learning), misalnya case method dan project based learning. Penilaian memakai rubrik deskriptif atau holistik dan portofolio. Media daring: SPADA UHO.
 
-=== AKHIR DOKUMEN ACUAN ===
+=== AKHIR LANDASAN KURIKULUM ===
 
 ### USER ###
-Rumuskan CPMK untuk mata kuliah Data Mining (3 SKS, semester 5).
+Rumuskan CPMK untuk mata kuliah Jaringan Komputer (4 SKS, semester 4).
 
 Ketentuan:
 - 3 sampai 5 CPMK, masing-masing menunjuk ke CPL yang dibebankan di bawah ini.
@@ -206,18 +206,18 @@ CPL YANG DIBEBANKAN:
     "alasan": "Mengoreksi kata kerja tidak terukur 'memahami' pada draf 2026 menjadi kata kerja Bloom C4 'menganalisis' sesuai KKNI level 6 dan panduan APTIKOM."
   },
   {
-    "kode": "CPL08",
-    "ranah": "Keterampilan Khusus",
-    "rumusan": "Mampu mengimplementasikan metode kecerdasan artifisial untuk memecahkan persoalan komputasi di wilayah pesisir dan pedesaan.",
+    "kode": "CPL05",
+    "ranah": "Pengetahuan",
+    "rumusan": "Mampu merancang arsitektur aplikasi teknologi multiplatform berbasis kebutuhan industri dan masyarakat.",
     "profil_lulusan": [
-      "PL03",
+      "PL01",
       "PL04"
     ],
-    "alasan": "Mewujudkan profil lulusan PL04 dan keunggulan spesifik UHO bidang wilayah pesisir dan pedesaan sesuai standar kurikulum APTIKOM."
+    "alasan": "Memperbaiki rumusan draf 2026 yang bermakna ganda menjadi KKO terukur C6 'merancang' sesuai standar keilmuan APTIKOM."
   }
 ]
 
-BAHAN KAJIAN: BK06, BK18
+BAHAN KAJIAN: BK08
 
 KONTEKS RPS LAMA (hasil retrieval):
 [kurikulum_ilkom_2022_ringkas.md #0]

@@ -36,8 +36,8 @@ return [
     ],
 
     'folder_dokumen' => [
-        'acuan' => 'Dokumen acuan (dimasukkan utuh ke prompt)',
-        'rps_lama' => 'Dokumen RAG (dipecah & diambil lewat retrieval)',
+        'landasan_kurikulum' => 'Landasan Kurikulum',
+        'referensi_pendukung' => 'Referensi Pendukung',
     ],
 
     // dokumen kurikulum utuh (PDF) yang dipecah lewat menu Pemecah dokumen; tidak dibaca langsung oleh RAG

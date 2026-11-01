@@ -1,0 +1,42 @@
+{
+  "mata_kuliah": "Computer Vision",
+  "cpmk": [
+    {
+      "kode": "CPMK-1",
+      "rumusan": "Menganalisis teknik ekstraksi fitur, representasi visual, dan pembentukan citra digital dalam arsitektur sistem visi komputer.",
+      "cpl_terkait": [
+        "CPL03"
+      ],
+      "level_bloom": "C4",
+      "kata_kerja": "menganalisis"
+    },
+    {
+      "kode": "CPMK-2",
+      "rumusan": "Mengimplementasikan algoritma deteksi objek, segmentasi, dan pelacakan berbasis kecerdasan artifisial untuk pengolahan data visual.",
+      "cpl_terkait": [
+        "CPL08"
+      ],
+      "level_bloom": "C3",
+      "kata_kerja": "mengimplementasikan"
+    },
+    {
+      "kode": "CPMK-3",
+      "rumusan": "Mengevaluasi performa model visi komputer dan algoritma pembelajaran mesin berdasarkan metrik evaluasi standar pada skenario komputasi organisasi.",
+      "cpl_terkait": [
+        "CPL03"
+      ],
+      "level_bloom": "C5",
+      "kata_kerja": "mengevaluasi"
+    },
+    {
+      "kode": "CPMK-4",
+      "rumusan": "Membangun sistem visi komputer cerdas untuk penyelesaian permasalahan komputasi kontekstual di wilayah pesisir dan pedesaan.",
+      "cpl_terkait": [
+        "CPL08"
+      ],
+      "level_bloom": "C6",
+      "kata_kerja": "membangun"
+    }
+  ],
+  "catatan_revisi": "Penyusunan CPMK mengoreksi kecenderungan perumusan RPS lama yang masih menggunakan kata kerja tidak terukur seperti 'memahami'. Setiap rumusan kini menggunakan satu kata kerja operasional terukur berbasis taksonomi Bloom revisi (C3 hingga C6), memastikan keselarasan konstruktif (constructive alignment) dengan CPL03 (Pengetahuan) dan CPL08 (Keterampilan Khusus), serta secara eksplisit mengintegrasikan keunggulan komparatif prodi dalam konteks wilayah pesisir dan pedesaan."
+}

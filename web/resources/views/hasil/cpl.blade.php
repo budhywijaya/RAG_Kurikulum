@@ -14,6 +14,7 @@
 </div>
 
 @if ($cpl)
+    @include('hasil._review', ['namaReview' => '1_cpl'])
     @include('partials.peringatan', ['peringatan' => $peringatan])
     @foreach (\App\Services\Rag::RANAH as $ranah)
         @php($daftar = collect($cpl['cpl'])->where('ranah', $ranah))

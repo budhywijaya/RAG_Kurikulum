@@ -1,0 +1,49 @@
+/* Scoped to the result editor; shared application styles stay untouched. */
+#form-edit .editor-group {
+    min-width: 0;
+    margin: 0 0 1rem;
+    padding: .9rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--panel);
+}
+#form-edit .editor-group > summary {
+    cursor: pointer;
+    font-weight: 650;
+    overflow-wrap: anywhere;
+}
+#form-edit .editor-group[open] > summary { margin-bottom: 1rem; }
+#form-edit .editor-group > summary:focus-visible,
+#form-edit .btn:focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 3px;
+}
+#form-edit .editor-item {
+    padding: .8rem 0;
+    border-top: 1px solid var(--line);
+}
+#form-edit .editor-item > .editor-group { margin-bottom: .6rem; }
+#form-edit .medan { min-width: 0; margin-bottom: .85rem; }
+#form-edit .medan > label { display: block; margin-bottom: .35rem; }
+#form-edit .medan > input:not([type="checkbox"]),
+#form-edit .medan > textarea,
+#form-edit .medan > select { width: 100%; max-width: 100%; box-sizing: border-box; }
+#form-edit textarea { resize: vertical; }
+#form-edit .editor-item > .btn { color: var(--bad); border-color: var(--line); }
+#form-edit .editor-toolbar { margin-bottom: 1rem; align-items: flex-start; }
+#form-edit .editor-footer {
+    position: sticky;
+    bottom: 0;
+    z-index: 2;
+    padding: 1rem 0 .5rem;
+    border-top: 1px solid var(--line);
+    background: var(--panel);
+    flex-wrap: wrap;
+}
+#form-edit #cek-json { color: var(--bad); overflow-wrap: anywhere; }
+#form-edit [hidden] { display: none !important; }
+@media (max-width: 640px) {
+    #form-edit .editor-group { padding: .65rem; }
+    #form-edit .editor-toolbar { align-items: stretch; }
+    #form-edit .editor-footer .btn { width: 100%; }
+}

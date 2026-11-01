@@ -1,0 +1,160 @@
+{
+  "mata_kuliah": "Jaringan Komputer",
+  "sks": 4,
+  "semester": 4,
+  "deskripsi": "Mata kuliah Jaringan Komputer membekali mahasiswa dengan penguasaan arsitektur komunikasi data berlapis (model OSI dan TCP/IP), kalkulasi dan implementasi skema pengalamatan logis (IPv4 VLSM/CIDR dan IPv6), perutean statis maupun dinamis (OSPF), segmentasi jaringan logis (VLAN) dan perutean antar-VLAN, mekanisme keamanan perimeter serta translasi alamat (ACL dan NAT), perancangan cetak biru arsitektur jaringan yang aman dan skalabel, serta evaluasi keandalan koneksi berbasis parameter Quality of Service (QoS) untuk mendukung ekosistem aplikasi multiplatform.",
+  "pertemuan": [
+    {
+      "minggu": 1,
+      "sub_cpmk": "Sub-CPMK-1",
+      "materi": "Prinsip transmisi data, topologi jaringan komputer, karakteristik media fisik (guided dan unguided), fungsi data link layer, serta teknik framing dan deteksi galat (Parity, Checksum, CRC).",
+      "metode_pembelajaran": "Kuliah interaktif dan diskusi kelompok terarah (Collaborative Learning).",
+      "pengalaman_belajar": "Mendiskusikan karakteristik media transmisi fisik dan menganalisis mekanisme deteksi galat framing melalui studi perbandingan.",
+      "bentuk_penilaian": "Kuis teoretis dan lembar kerja analisis framing data.",
+      "bobot_persen": 3.0
+    },
+    {
+      "minggu": 2,
+      "sub_cpmk": "Sub-CPMK-2",
+      "materi": "Mekanisme kontrol aliran data (Stop-and-Wait, Sliding Window), efisiensi throughput transmisi, serta proses enkapsulasi dan dekapsulasi paket pada arsitektur berlapis OSI dan TCP/IP.",
+      "metode_pembelajaran": "Problem Based Learning dan praktikum simulasi enkapsulasi data.",
+      "pengalaman_belajar": "Mengkalkulasi efisiensi transmisi data dan melakukan simulasi proses enkapsulasi paket pada packet analyzer.",
+      "bentuk_penilaian": "Penilaian tugas kalkulasi efisiensi transmisi dan laporan simulasi enkapsulasi.",
+      "bobot_persen": 4.0
+    },
+    {
+      "minggu": 3,
+      "sub_cpmk": "Sub-CPMK-3",
+      "materi": "Protokol lapisan transport (mekanisme connection-oriented TCP vs connectionless UDP, flow control, 3-way handshake) dan protokol aplikasi utama (HTTP, DNS, DHCP).",
+      "metode_pembelajaran": "Praktikum packet inspection dan diskusi pemecahan kasus lalu lintas data.",
+      "pengalaman_belajar": "Menangkap dan menganalisis paket data protokol transport dan aplikasi menggunakan perangkat lunak Wireshark.",
+      "bentuk_penilaian": "Laporan praktikum inspeksi paket data dan kuis komparasi protokol.",
+      "bobot_persen": 4.0
+    },
+    {
+      "minggu": 4,
+      "sub_cpmk": "Sub-CPMK-4",
+      "materi": "Hierarki pengalamatan IPv4, kalkulasi subnetting dengan Variable Length Subnet Masking (VLSM) dan Classless Inter-Domain Routing (CIDR).",
+      "metode_pembelajaran": "Latihan terbimbing (drill and practice) dan penyelesaian studi kasus alokasi IP organisasi.",
+      "pengalaman_belajar": "Mengkalkulasi pembagian blok subnet jaringan organisasi secara efisien, bebas tumpang tindih, dan menentukan rentang host valid.",
+      "bentuk_penilaian": "Tes unjuk kerja kalkulasi skema pengalamatan VLSM.",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 5,
+      "sub_cpmk": "Sub-CPMK-5",
+      "materi": "Struktur pengalamatan IPv6 (Global Unicast, Link-Local, Multicast), konfigurasi statis antarmuka, dan mekanisme Stateless Address Autoconfiguration (SLAAC).",
+      "metode_pembelajaran": "Praktikum laboratorium mandiri dan demonstrasi interaktif.",
+      "pengalaman_belajar": "Mengonfigurasi pengalamatan IPv6 secara statis dan menguji mekanisme SLAAC pada simulator perangkat jaringan.",
+      "bentuk_penilaian": "Uji unjuk kerja konfigurasi IPv6 dan pengujian konektivitas antarmuka.",
+      "bobot_persen": 4.0
+    },
+    {
+      "minggu": 6,
+      "sub_cpmk": "Sub-CPMK-6",
+      "materi": "Konsep perutean (routing), struktur tabel routing, implementasi static routing dan default routing pada topologi multi-router.",
+      "metode_pembelajaran": "Praktikum pemecahan masalah (troubleshooting lab) pada simulator jaringan.",
+      "pengalaman_belajar": "Membangun tabel perutean statis multi-router serta memvalidasi jalur data menggunakan utilitas ping dan traceroute.",
+      "bentuk_penilaian": "Penilaian unjuk kerja konfigurasi static routing dan verifikasi keterhubungan rute.",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 7,
+      "sub_cpmk": "Sub-CPMK-7",
+      "materi": "Konsep perutean dinamis Link-State, protokol Open Shortest Path First (OSPF), parameter single-area, wildcard mask, metric cost, dan konvergensi tabel rute.",
+      "metode_pembelajaran": "Lab-based learning dan eksperimen simulasi kegagalan tautan (link failure).",
+      "pengalaman_belajar": "Mengonfigurasi OSPF pada jaringan multi-router dan menguji kecepatan adaptasi rute saat terjadi perubahan status link.",
+      "bentuk_penilaian": "Portofolio konfigurasi OSPF dan log analisis konvergensi rute.",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 8,
+      "sub_cpmk": "UTS",
+      "materi": "Materi pertemuan minggu ke-1 sampai minggu ke-7: Arsitektur protokol jaringan, kalkulasi efisiensi transmisi, analisis paket transport/aplikasi, subnetting VLSM, IPv6, serta routing statis dan OSPF.",
+      "metode_pembelajaran": "Ujian Tengah Semester (Tes tertulis dan tes unjuk kerja konfigurasi).",
+      "pengalaman_belajar": "Menyelesaikan soal komprehensif pemecahan masalah jaringan dan melakukan konfigurasi routing multi-hop secara mandiri.",
+      "bentuk_penilaian": "Tes tertulis essay analitis dan tes praktik laboratorium berwaktu.",
+      "bobot_persen": 15.0
+    },
+    {
+      "minggu": 9,
+      "sub_cpmk": "Sub-CPMK-8",
+      "materi": "Segmentasi jaringan dengan Virtual Local Area Network (VLAN), konfigurasi port access, trunking IEEE 802.1Q, dan inter-VLAN routing (router-on-a-stick dan switch layer 3).",
+      "metode_pembelajaran": "Case Method dan praktikum segmentasi jaringan kampus/organisasi.",
+      "pengalaman_belajar": "Mengonfigurasi VLAN dan trunking untuk membatasi domain siaran serta menghubungkan lalu lintas antar-VLAN menggunakan sub-interface router.",
+      "bentuk_penilaian": "Penilaian unjuk kerja konfigurasi inter-VLAN routing dan uji konektivitas lintas segmen.",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 10,
+      "sub_cpmk": "Sub-CPMK-9",
+      "materi": "Mekanisme keamanan perimeter menggunakan Access Control List (Standard dan Extended ACL) serta translasi alamat dengan Network Address Translation (Static, Dynamic, dan PAT).",
+      "metode_pembelajaran": "Problem Based Learning dan praktikum implementasi keamanan perimeter.",
+      "pengalaman_belajar": "Menyusun rule penyaringan paket data dengan ACL dan mengonfigurasi NAT/PAT untuk menghubungkan jaringan privat ke jaringan publik.",
+      "bentuk_penilaian": "Penilaian tugas unjuk kerja konfigurasi ACL dan NAT pada simulator jaringan.",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 11,
+      "sub_cpmk": "Sub-CPMK-10",
+      "materi": "Prinsip perancangan hierarki jaringan enterprise (Core, Distribution, Access), redundansi tautan, estimasi alokasi bandwidth, dan parameter keamanan arsitektur terdistribusi multiplatform.",
+      "metode_pembelajaran": "Project-Based Learning (tahap formulasi kebutuhan dan perancangan cetak biru arsitektur).",
+      "pengalaman_belajar": "Merancang cetak biru arsitektur jaringan terdistribusi yang aman dan skalabel berbasis studi kasus kebutuhan infrastruktur multiplatform.",
+      "bentuk_penilaian": "Rubrik penilaian proposal desain cetak biru arsitektur jaringan (perancangan C6).",
+      "bobot_persen": 7.0
+    },
+    {
+      "minggu": 12,
+      "sub_cpmk": "Sub-CPMK-10",
+      "materi": "Penerapan dan integrasi cetak biru arsitektur jaringan terdistribusi (VLAN, perutean dinamis OSPF, NAT, dan ACL) pada simulator jaringan enterprise.",
+      "metode_pembelajaran": "Project-Based Learning (tahap konstruksi dan simulasi sistem utuh).",
+      "pengalaman_belajar": "Mengimplementasikan hasil rancangan cetak biru jaringan ke dalam lingkungan simulator jaringan berskala enterprise secara terintegrasi.",
+      "bentuk_penilaian": "Rubrik unjuk kerja proyek implementasi arsitektur jaringan multiplatform (konstruksi C6).",
+      "bobot_persen": 8.0
+    },
+    {
+      "minggu": 13,
+      "sub_cpmk": "Sub-CPMK-11",
+      "materi": "Parameter Quality of Service (QoS): throughput, packet loss, end-to-end delay, dan jitter, serta teknik pengukuran trafik transmisi menggunakan network analyzer.",
+      "metode_pembelajaran": "Eksperimen laboratorium dan analisis pengukuran performa kuantitatif.",
+      "pengalaman_belajar": "Melakukan pengukuran kuantitatif terhadap lalu lintas transmisi data pada topologi jaringan terdistribusi menggunakan Wireshark dan iPerf.",
+      "bentuk_penilaian": "Laporan teknis pengukuran metrik QoS dan analisis data transmisi (C4).",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 14,
+      "sub_cpmk": "Sub-CPMK-12",
+      "materi": "Standar acuan performa jaringan (ITU-T G.1010 dan standarisasi TIPHON), teknik komparasi performa aktual, dan identifikasi anomali transmisi pada jaringan multiplatform.",
+      "metode_pembelajaran": "Studi kasus komparatif dan diskusi evaluasi kinerja transmisi.",
+      "pengalaman_belajar": "Mengevaluasi keandalan koneksi jaringan dengan membandingkan metrik empiris terhadap standar baku performa layanan aplikasi.",
+      "bentuk_penilaian": "Rubrik penilaian analisis studi kasus evaluasi keandalan jaringan (C5).",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 15,
+      "sub_cpmk": "Sub-CPMK-12",
+      "materi": "Penyusunan laporan evaluasi komprehensif, formulasi rekomendasi perbaikan dan optimasi bandwidth jaringan, serta pemaparan hasil audit performa.",
+      "metode_pembelajaran": "Presentasi proyek kelompok dan peer-review hasil evaluasi sistem.",
+      "pengalaman_belajar": "Mempresentasikan hasil evaluasi QoS jaringan, merumuskan rekomendasi optimasi teknis, dan mempertahankan laporan di depan forum kelas.",
+      "bentuk_penilaian": "Rubrik penilaian presentasi proyek dan dokumen rekomendasi optimasi jaringan (C5).",
+      "bobot_persen": 5.0
+    },
+    {
+      "minggu": 16,
+      "sub_cpmk": "UAS",
+      "materi": "Evaluasi komprehensif proyek perancangan arsitektur jaringan terdistribusi yang aman serta evaluasi performa transmisi berbasis QoS (Sub-CPMK-8 sampai Sub-CPMK-12).",
+      "metode_pembelajaran": "Ujian Akhir Semester (Asesmen portofolio proyek terpadu dan uji kompetensi lisan).",
+      "pengalaman_belajar": "Mempertanggungjawabkan keseluruhan prototipe rancang bangun jaringan dan dokumen evaluasi performa QoS di hadapan tim penguji.",
+      "bentuk_penilaian": "Asesmen portofolio proyek akhir rancang bangun dan evaluasi performa jaringan.",
+      "bobot_persen": 15.0
+    }
+  ],
+  "referensi": [
+    "Kurose, J. F., & Ross, K. W. (2021). Computer Networking: A Top-Down Approach (8th Edition). Pearson.",
+    "Tanenbaum, A. S., Feamster, N., & Wetherall, D. J. (2021). Computer Networks (6th Edition). Pearson.",
+    "Stallings, W. (2017). Data and Computer Communications (10th Edition). Pearson.",
+    "Forouzan, B. A. (2013). Data Communications and Networking (5th Edition). McGraw-Hill.",
+    "Cisco Networking Academy (2020). CCNA Routing and Switching: Introduction to Networks and Switching, Routing, and Wireless Essentials. Cisco Press.",
+    "ITU-T (2001). Recommendation G.1010: End-user multimedia QoS categories. International Telecommunication Union."
+  ]
+}

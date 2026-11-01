@@ -15,8 +15,8 @@ Route::get('/', DashboardController::class)->name('dashboard');
 
 Route::get('/dokumen', [DokumenController::class, 'index'])->name('dokumen.index');
 Route::post('/dokumen', [DokumenController::class, 'store'])->name('dokumen.store');
-Route::get('/dokumen/{folder}/{nama}', [DokumenController::class, 'show'])->name('dokumen.show')->where('folder', 'acuan|rps_lama');
-Route::delete('/dokumen/{folder}/{nama}', [DokumenController::class, 'destroy'])->name('dokumen.destroy')->where('folder', 'acuan|rps_lama');
+Route::get('/dokumen/{folder}/{nama}', [DokumenController::class, 'show'])->name('dokumen.show')->where('folder', 'landasan_kurikulum|referensi_pendukung|acuan|rps_lama');
+Route::delete('/dokumen/{folder}/{nama}', [DokumenController::class, 'destroy'])->name('dokumen.destroy')->where('folder', 'landasan_kurikulum|referensi_pendukung|acuan|rps_lama');
 
 Route::get('/proses', [RunController::class, 'index'])->name('runs.index');
 Route::post('/proses', [RunController::class, 'store'])->name('runs.store');
@@ -27,10 +27,12 @@ Route::post('/proses/{run}/batal', [RunController::class, 'cancel'])->name('runs
 Route::get('/pemecah', [PemecahController::class, 'index'])->name('pemecah.index');
 Route::post('/pemecah', [PemecahController::class, 'store'])->name('pemecah.store');
 Route::get('/pemecah/sumber/{nama}', [PemecahController::class, 'pindai'])->name('pemecah.pindai');
+Route::get('/pemecah/sumber/{nama}/lihat', [PemecahController::class, 'sumber'])->name('pemecah.sumber');
 Route::get('/pemecah/hasil/{slug}', [PemecahController::class, 'hasil'])->name('pemecah.hasil');
 Route::get('/pemecah/hasil/{slug}/edit', [PemecahController::class, 'edit'])->name('pemecah.edit');
 Route::put('/pemecah/hasil/{slug}', [PemecahController::class, 'update'])->name('pemecah.update');
 Route::get('/pemecah/hasil/{slug}/unduh', [PemecahController::class, 'unduh'])->name('pemecah.unduh');
+Route::get('/pemecah/hasil/{slug}/pratinjau', [PemecahController::class, 'pratinjau'])->name('pemecah.pratinjau');
 Route::post('/pemecah/hasil/{slug}/terapkan', [PemecahController::class, 'terapkan'])->name('pemecah.terapkan');
 
 Route::get('/uji-coba', [UjiCobaController::class, 'index'])->name('uji-coba');
@@ -51,3 +53,5 @@ Route::put('/pengaturan', [PengaturanController::class, 'update'])->name('pengat
 Route::post('/pengaturan/uji/{penyedia}', [PengaturanController::class, 'uji'])->name('pengaturan.uji');
 
 Route::get('/token', TokenController::class)->name('token');
+
+require __DIR__.'/review.php';

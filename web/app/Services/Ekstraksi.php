@@ -203,7 +203,7 @@ class Ekstraksi
     /** Profil lulusan, CPL, BK, dan susunan MK sebagai dokumen acuan ringkas. */
     public function keAcuan(array $h, string $slug): string
     {
-        $path = $this->rag->folderDokumen('acuan').DIRECTORY_SEPARATOR.self::namaAcuan($slug);
+        $path = $this->rag->folderDokumen('landasan_kurikulum').DIRECTORY_SEPARATOR.self::namaAcuan($slug);
         File::put($path, $this->markdownAcuan($h));
 
         return $path;
@@ -253,7 +253,7 @@ class Ekstraksi
      */
     public function keRag(array $h, string $slug): string
     {
-        $path = $this->rag->folderDokumen('rps_lama').DIRECTORY_SEPARATOR.self::namaRag($slug);
+        $path = $this->rag->folderDokumen('referensi_pendukung').DIRECTORY_SEPARATOR.self::namaRag($slug);
         File::put($path, $this->markdownRag($h));
 
         return $path;
@@ -318,9 +318,12 @@ class Ekstraksi
     private function tulisHasil(string $nama, array $data): ?string
     {
         $path = $this->rag->pathHasil($nama);
+        $review = new ReviewHasil($this->rag);
+        $review->sebelumPerubahan();
         $cadangan = $this->rag->cadangkan($path, $nama);
         File::ensureDirectoryExists(dirname($path));
         File::put($path, json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
+        $review->catatDraf($nama);
 
         return $cadangan;
     }

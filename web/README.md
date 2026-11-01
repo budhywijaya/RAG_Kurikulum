@@ -7,7 +7,7 @@ dibaca dari folder `../output/`.
 ## Fitur
 
 - **Beranda**: status index, CPL, pemetaan, dan tahap 3–5 per mata kuliah, dengan tombol untuk menjalankan tiap tahap.
-- **Dokumen & Index**: unggah/hapus dokumen `acuan/` dan `rps_lama/` (.md, .txt, .pdf), lalu index ulang.
+- **Dokumen & Index**: unggah/hapus dokumen **Landasan Kurikulum** (`dokumen/landasan_kurikulum/`) dan **Referensi Pendukung** (`dokumen/referensi_pendukung/`) (.md, .txt, .pdf), lalu index ulang.
 - **Hasil**: tabel CPL per ranah, matriks CPL × MK, serta CPMK, Sub-CPMK, dan RPS per mata kuliah.
 - **Revisi JSON**: edit hasil tiap tahap langsung di browser (dicek validitasnya). Tahap berikutnya membaca versi revisi.
 - **Validasi keselarasan**: aturan yang sama dengan skrip (kata kerja tidak terukur, kode yang tidak ada,
@@ -29,17 +29,21 @@ dibaca dari folder `../output/`.
 1. **Unggah** dokumen kurikulum utuh (.pdf/.md/.txt) ke `dokumen/arsip/`. Folder ini tidak dibaca langsung oleh RAG.
 2. **Pilih halaman.** `rag_kurikulum.py pindai` menandai halaman yang memuat kode PL/CPL/BK/MK/CPMK, tanpa Gemini.
    Halaman bisa ditambah atau dibuang, dan perkiraan token tampil langsung.
-3. **Ekstrak.** Hanya halaman terpilih yang dikirim ke Gemini, sekali saja, dengan tingkat berpikir *low* dan tanpa dokumen acuan
+3. **Ekstrak.** Hanya halaman terpilih yang dikirim ke Gemini, sekali saja, dengan tingkat berpikir *low* dan tanpa Landasan Kurikulum
    di prompt. Hasilnya disimpan ke `output/ekstraksi/<nama berkas>.json`. Tombol *Uji coba* menjalankannya tanpa Gemini.
 4. **Review dan terapkan.** Hasilnya divalidasi (kode ganda, rujukan yang tidak ada, ranah, kata kerja tidak terukur),
    lalu bisa direvisi sebagai JSON dan diterapkan sebagai:
-   - **dokumen acuan** `dokumen/acuan/03_ekstraksi_<nama>.md` berisi profil lulusan, CPL, BK, dan susunan MK
+   - **Landasan Kurikulum** `dokumen/landasan_kurikulum/03_ekstraksi_<nama>.md` berisi profil lulusan, CPL, BK, dan susunan MK
      (ikut masuk ke setiap prompt, jadi hapus ringkasan manual yang digantikannya);
-   - **dokumen RAG** `dokumen/rps_lama/cpmk_<nama>.md` berisi CPMK, satu paragraf per MK, supaya hanya CPMK MK yang
+   - **Referensi Pendukung** `dokumen/referensi_pendukung/cpmk_<nama>.md` berisi CPMK, satu paragraf per MK, supaya hanya CPMK MK yang
      sedang diproses yang ikut ke prompt (perlu index ulang);
    - **hasil Tahap 1/Tahap 2** (opsional, menimpa `1_cpl.json`/`2_pemetaan.json` setelah dicadangkan).
 
 Untuk draf kurikulum 97 halaman, ekstraksi mengirim 48–49 halaman (~22.000 token input), dan cukup sekali per versi dokumen.
+
+**Kompatibilitas instalasi lama:** untuk setiap kategori, runtime memilih folder baru jika ada;
+jika belum ada, runtime memakai folder lama (`dokumen/acuan/` atau `dokumen/rps_lama/`).
+Jangan menaruh dokumen di kedua nama sekaligus; folder lama tidak digabung dengan folder baru.
 
 ## Ekspor dokumen
 

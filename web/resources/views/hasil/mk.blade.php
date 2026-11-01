@@ -29,8 +29,7 @@
         <a href="{{ route('hasil.mk', [$mk['slug'], 'tab' => $kunci]) }}" @class(['aktif' => $tab === $kunci])>
             {{ $judul }}
             @if ($data[$kunci])
-                @if (count($peringatan[$kunci]))<span class="lencana warn">{{ count($peringatan[$kunci]) }}</span>
-                @else<span class="lencana ok">✓</span>@endif
+                <span class="lencana {{ in_array($reviewTab[$kunci]['status'], ['direview', 'final']) ? 'ok' : 'warn' }}">{{ $reviewTab[$kunci]['label'] }}</span>
             @endif
         </a>
     @endforeach
@@ -50,6 +49,7 @@
         @if ($prasyarat[$tab]) Belum dibuat. Jalankan tahap ini. @else Selesaikan tahap sebelumnya dulu. @endif
     </div>
 @else
+    @include('hasil._review', ['namaReview' => $berkas[$tab]])
     @include('partials.peringatan', ['peringatan' => $peringatan[$tab]])
 
     {{-- ===================== CPMK ===================== --}}

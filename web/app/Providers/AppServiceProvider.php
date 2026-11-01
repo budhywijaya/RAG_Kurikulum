@@ -28,7 +28,7 @@ class AppServiceProvider extends ServiceProvider
         });
 
         // partials.jalankan bisa dirender puluhan kali per halaman, jadi hitung sekali per request
-        View::composer(['layouts.app', 'partials.jalankan', 'uji-coba', 'pemecah.pindai'], function ($view) {
+        View::composer(['layouts.app', 'partials.jalankan', 'partials.langkah-berikutnya', 'uji-coba', 'pemecah.pindai'], function ($view) {
             static $status;
             $status ??= [
                 'runAktif' => Run::aktif()->latest()->first(),

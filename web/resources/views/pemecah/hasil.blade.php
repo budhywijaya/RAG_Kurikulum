@@ -5,16 +5,29 @@
     $jumlah = fn ($b) => count($h[$b]);
     $daftar = fn ($a) => implode(', ', $a);
     $angka = fn ($n) => number_format($n, 0, ',', '.');
+    $sumberPdf = strtolower(pathinfo($h['sumber'], PATHINFO_EXTENSION)) === 'pdf';
 @endphp
 
 @section('isi')
+@if (session('pemecahDiterapkan.slug') === $slug)
+    <section class="panel review-setelah" aria-labelledby="judul-setelah">
+        <h2 id="judul-setelah">Penerapan selesai</h2>
+        <p>Periksa hasil yang baru diterapkan. Index ulang dijalankan terpisah; penerapan ini tidak memanggil API/AI.</p>
+        <div class="baris">
+            @if (in_array('cpl', session('pemecahDiterapkan.tujuan', [])))<a class="btn utama" href="{{ route('hasil.cpl') }}">Buka CPL</a>@endif
+            @if (in_array('pemetaan', session('pemecahDiterapkan.tujuan', [])))<a class="btn" href="{{ route('hasil.pemetaan') }}">Buka pemetaan</a>@endif
+            @if (in_array('rag', session('pemecahDiterapkan.tujuan', [])))<a class="btn" href="{{ route('dokumen.index') }}">Index ulang</a>@endif
+            @if (in_array('acuan', session('pemecahDiterapkan.tujuan', [])))<a class="btn" href="{{ route('dokumen.index') }}">Buka Landasan Kurikulum</a>@endif
+        </div>
+    </section>
+@endif
 <div class="kepala">
     <div>
         <h1>Hasil ekstraksi</h1>
         <div class="sub">{{ $h['sumber'] }} · halaman {{ $h['halaman_dipakai'] ?: '–' }}</div>
     </div>
     <div class="baris">
-        <a class="btn kecil" href="{{ route('pemecah.edit', $slug) }}">Revisi JSON</a>
+        <a class="btn kecil" href="{{ route('pemecah.edit', $slug) }}">Revisi hasil</a>
         <a class="btn kecil" href="{{ route('pemecah.unduh', $slug) }}">.json</a>
         @if ($sumberAda)<a class="btn kecil" href="{{ route('pemecah.pindai', $h['sumber']) }}">Ekstrak ulang</a>@endif
     </div>
@@ -36,8 +49,10 @@
 @endif
 @include('partials.peringatan', ['peringatan' => $peringatan])
 
-<p class="muted kecil">Periksa isinya dengan dokumen asli (nomor halaman tercantum). Perbaiki lewat <em>Revisi JSON</em> sebelum diterapkan.</p>
+<p class="muted kecil">Periksa isinya dengan dokumen asli (nomor halaman tercantum). Perbaiki lewat <em>Revisi hasil</em> sebelum diterapkan.</p>
 
+<div id="review-berdampingan" @class(['review-berdampingan' => $sumberAda && $sumberPdf])>
+<div class="review-hasil">
 <details class="panel" open>
     <summary><h2>Profil lulusan</h2> <span class="lencana">{{ $jumlah('profil_lulusan') }}</span></summary>
     @include('pemecah._tabel', [
@@ -80,18 +95,37 @@
     ])
 </details>
 
-<form method="post" action="{{ route('pemecah.terapkan', $slug) }}" class="panel" id="form-terapkan">
-    @csrf
+</div>
+@if ($sumberAda)
+    <aside class="panel review-sumber" aria-labelledby="judul-sumber">
+        <h2 id="judul-sumber">Dokumen sumber</h2>
+        <p id="halaman-sumber" role="status" aria-live="polite">Pilih nomor halaman pada hasil ekstraksi.</p>
+        <a class="btn kecil" id="buka-sumber" href="{{ route('pemecah.sumber', $h['sumber']) }}" target="_blank" rel="noopener">Buka sumber di tab baru</a>
+        @if ($sumberPdf)
+            <p class="muted kecil">Jika PDF tidak tampil, gunakan tautan tab baru. Nomor halaman adalah halaman PDF, bukan nomor cetak.</p>
+            <object id="pratinjau-sumber" data="{{ route('pemecah.sumber', $h['sumber']) }}#page=1" type="application/pdf" aria-label="Pratinjau PDF sumber">
+                <p>Browser tidak mendukung pratinjau PDF. <a href="{{ route('pemecah.sumber', $h['sumber']) }}" target="_blank" rel="noopener">Buka sumber di tab baru</a>.</p>
+            </object>
+        @else
+            <p class="muted kecil">Sumber teks dibuka sebagai teks polos; penomoran halaman tidak tersedia pada MD/TXT.</p>
+        @endif
+    </aside>
+@else
+    <p class="alert warn">Berkas sumber tidak tersedia. Unggah kembali sumber untuk memeriksa halaman.</p>
+@endif
+</div>
+
+<form method="get" action="{{ route('pemecah.pratinjau', $slug) }}" class="panel" id="form-terapkan">
     <h2>Terapkan hasil</h2>
 
     <label class="pilihan">
         <input type="checkbox" name="acuan" value="1" checked>
         <span>
-            <strong>Simpan sebagai dokumen acuan</strong>
-            Profil lulusan, CPL, BK, dan susunan MK ke <code>dokumen/acuan/{{ $namaAcuan }}</code>
+            <strong>Simpan sebagai Landasan Kurikulum</strong>
+            Profil lulusan, CPL, BK, dan susunan MK ke <code>{{ $folderLandasan }}/{{ $namaAcuan }}</code>
             (~{{ $angka($tokenAcuan) }} token).
             <span class="muted kecil" style="display:block">
-                Acuan ikut masuk ke <em>setiap</em> prompt. Acuan lain saat ini ~{{ $angka($tokenAcuanLain) }} token:
+                Landasan Kurikulum ikut masuk ke <em>setiap</em> prompt. Dokumen landasan lainnya saat ini ~{{ $angka($tokenAcuanLain) }} token:
                 {{ collect($acuan)->pluck('nama')->reject(fn ($n) => $n === $namaAcuan)->implode(', ') ?: '–' }}.
                 Jika berkas ini menggantikan ringkasan manual, hapus yang lama di menu
                 <a href="{{ route('dokumen.index') }}">Dokumen</a> agar isinya tidak dobel.
@@ -102,8 +136,8 @@
     <label class="pilihan">
         <input type="checkbox" name="rag" value="1" @checked($jumlah('cpmk')) @disabled(! $jumlah('cpmk'))>
         <span>
-            <strong>Simpan CPMK sebagai dokumen RAG</strong>
-            CPMK per mata kuliah ke <code>dokumen/rps_lama/{{ $namaRag }}</code>, sehingga hanya CPMK mata kuliah yang sedang
+            <strong>Simpan CPMK sebagai Referensi Pendukung</strong>
+            CPMK per mata kuliah ke <code>{{ $folderReferensi }}/{{ $namaRag }}</code>, sehingga hanya CPMK mata kuliah yang sedang
             diproses yang ikut ke prompt Tahap 3. Perlu <a href="{{ route('dokumen.index') }}">index ulang</a> setelahnya.
         </span>
     </label>
@@ -126,23 +160,20 @@
             @if (count($mkTerlepas))
                 <span class="alert warn" style="display:block;margin:.5rem 0 0">
                     Mata kuliah berikut sudah punya CPMK/Sub-CPMK/RPS, tetapi namanya tidak ada di susunan MK ini, sehingga hasilnya
-                    tidak akan tampil lagi: <strong>{{ implode(', ', $mkTerlepas) }}</strong>. Samakan namanya lewat Revisi JSON bila perlu.
+                    tidak akan tampil lagi: <strong>{{ implode(', ', $mkTerlepas) }}</strong>. Samakan namanya lewat Revisi hasil bila perlu.
                 </span>
             @endif
         </span>
     </label>
 
-    <button class="btn utama">Terapkan</button>
+    <button class="btn utama">Pratinjau sebelum menerapkan</button>
 </form>
 @endsection
 
+@push('gaya')
+<link rel="stylesheet" href="{{ asset('css/pemecah-review.css') }}?v={{ filemtime(public_path('css/pemecah-review.css')) }}">
+@endpush
+
 @push('skrip')
-<script>
-document.getElementById('form-terapkan').addEventListener('submit', e => {
-    const timpa = [...e.target.querySelectorAll('input[data-timpa]:checked')].map(i => i.dataset.timpa).filter(Boolean);
-    if (timpa.length && !confirm('Hasil ' + timpa.join(' dan ') + ' yang sekarang akan ditimpa (salinannya disimpan di output/riwayat/). Lanjutkan?')) {
-        e.preventDefault();
-    }
-});
-</script>
+<script src="{{ asset('js/pemecah-review.js') }}?v={{ filemtime(public_path('js/pemecah-review.js')) }}" defer></script>
 @endpush

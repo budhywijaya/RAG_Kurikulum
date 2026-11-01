@@ -1,0 +1,42 @@
+{
+  "mata_kuliah": "Data Science",
+  "cpmk": [
+    {
+      "kode": "CPMK-1",
+      "rumusan": "Menganalisis karakteristik data dan teknik pra-pemrosesan berbasis prinsip manajemen data serta statistika inferensial untuk kebutuhan pemodelan.",
+      "cpl_terkait": [
+        "CPL03"
+      ],
+      "level_bloom": "C4",
+      "kata_kerja": "menganalisis"
+    },
+    {
+      "kode": "CPMK-2",
+      "rumusan": "Membandingkan performa berbagai algoritma pembelajaran mesin dan penambangan data dalam menyelesaikan persoalan komputasi organisasi.",
+      "cpl_terkait": [
+        "CPL03"
+      ],
+      "level_bloom": "C4",
+      "kata_kerja": "membandingkan"
+    },
+    {
+      "kode": "CPMK-3",
+      "rumusan": "Mengimplementasikan alur kerja ilmu data (data science lifecycle) berbasis metode kecerdasan artifisial untuk pemecahan masalah empiris di wilayah pesisir dan pedesaan.",
+      "cpl_terkait": [
+        "CPL08"
+      ],
+      "level_bloom": "C3",
+      "kata_kerja": "mengimplementasikan"
+    },
+    {
+      "kode": "CPMK-4",
+      "rumusan": "Mengevaluasi efektivitas dan kelayakan model analitika data pada studi kasus komputasi spesifik kawasan pesisir dan perdesaan.",
+      "cpl_terkait": [
+        "CPL08"
+      ],
+      "level_bloom": "C5",
+      "kata_kerja": "mengevaluasi"
+    }
+  ],
+  "catatan_revisi": "Penyempurnaan rumusan capaian dari kurikulum sebelumnya yang masih menggunakan kata kerja tidak terukur (seperti 'memahami') menjadi kata kerja operasional taksonomi Bloom revisi level C3-C5 yang terukur, pemenuhan keterkaitan eksplisit dengan CPL03 dan CPL08, pengintegrasian bahan kajian BK06, BK18, dan BK20, serta penegasan konteks pemecahan masalah komputasi wilayah pesisir dan pedesaan sesuai keunggulan lokal UHO."
+}

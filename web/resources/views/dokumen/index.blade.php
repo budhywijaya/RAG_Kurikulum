@@ -16,7 +16,7 @@
             <div class="muted kecil">
                 @if ($index['ada'])
                     {{ $index['chunk'] }} chunk dari {{ $index['dokumen'] }} dokumen · dibuat {{ date('d M Y H:i', $index['diubah']) }}
-                    @if ($index['usang'])<span class="lencana warn">ada dokumen rps_lama yang lebih baru, index ulang</span>@endif
+                    @if ($index['usang'])<span class="lencana warn">Referensi Pendukung telah berubah, index ulang</span>@endif
                 @else
                     Index belum dibuat.
                 @endif
@@ -31,10 +31,10 @@
     <form method="post" action="{{ route('dokumen.store') }}" enctype="multipart/form-data" class="baris" style="align-items:flex-end">
         @csrf
         <div style="flex:1;min-width:220px">
-            <label for="folder">Folder tujuan</label>
+            <label for="folder">Jenis dokumen</label>
             <select name="folder" id="folder">
                 @foreach (config('rag.folder_dokumen') as $kunci => $label)
-                    <option value="{{ $kunci }}">{{ $kunci }} — {{ $label }}</option>
+                    <option value="{{ $kunci }}">{{ $label }}</option>
                 @endforeach
             </select>
         </div>
@@ -45,14 +45,15 @@
         <button class="btn utama">Unggah</button>
     </form>
     <p class="muted kecil" style="margin-top:.75rem">
-        <strong>acuan/</strong>: SN-Dikti, KKNI, panduan OBE, profil lulusan, daftar MK. Dimasukkan utuh ke setiap prompt, jadi jaga tetap ringkas.<br>
-        <strong>rps_lama/</strong>: RPS lama, kurikulum lama, contoh prodi lain. Dipecah menjadi chunk dan diambil lewat retrieval.
+        <strong>Landasan Kurikulum</strong>: regulasi, pedoman, profil lulusan, dan struktur program studi yang harus diikuti dalam penyusunan kurikulum. Digunakan utuh pada setiap penyusunan, jadi jaga tetap ringkas.<br>
+        <strong>Referensi Pendukung</strong>: RPS, kurikulum, atau dokumen pembanding. AI mengambil bagian yang relevan sebagai bahan pendukung penyusunan. Jalankan index ulang setelah menambah atau mengubah dokumen.
     </p>
 </div>
 
 @foreach ($folder as $kunci => $f)
     <div class="panel">
-        <h2>{{ $kunci }}/ <span class="muted kecil" style="font-weight:400">{{ $f['label'] }}</span></h2>
+        <h2>{{ $f['label'] }}</h2>
+        <p class="muted kecil"><code>{{ $f['path'] }}/</code></p>
         @if (count($f['file']))
             <div class="tabel-wrap">
                 <table>

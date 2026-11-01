@@ -2,7 +2,9 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Run;
 use App\Services\Rag;
+use App\Services\ReviewHasil;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\File;
 
@@ -14,6 +16,7 @@ class HasilController extends Controller
 
         return view('hasil.cpl', [
             'cpl' => $cpl,
+            'review' => app(ReviewHasil::class)->status('1_cpl'),
             'peringatan' => $cpl ? $rag->validasiCpl($cpl) : [],
         ]);
     }
@@ -28,6 +31,7 @@ class HasilController extends Controller
             'cpl' => collect($cpl['cpl'] ?? [])->keyBy('kode'),
             'mk' => $rag->daftarMk(),
             'ada' => (bool) $pemetaan,
+            'review' => app(ReviewHasil::class)->status('2_pemetaan'),
             'peringatan' => $pemetaan ? $rag->validasiPemetaan($pemetaan, $cpl) : [],
         ]);
     }
@@ -46,6 +50,7 @@ class HasilController extends Controller
         if (! in_array($tab, ['cpmk', 'subcpmk', 'rps'])) {
             $tab = $rps ? 'rps' : ($sub ? 'subcpmk' : 'cpmk');
         }
+        $request->session()->put('kurikulum_terakhir', ['slug' => $slug, 'tab' => $tab]);
 
         return view('hasil.mk', [
             'mk' => $mk,
@@ -54,6 +59,8 @@ class HasilController extends Controller
             'cpmk' => $cpmk,
             'sub' => $sub,
             'rps' => $rps,
+            'review' => app(ReviewHasil::class)->status(Rag::namaHasil($tab, $nama)),
+            'reviewTab' => collect(['cpmk', 'subcpmk', 'rps'])->mapWithKeys(fn ($t) => [$t => app(ReviewHasil::class)->status(Rag::namaHasil($t, $nama))])->all(),
             'peringatan' => [
                 'cpmk' => $cpmk ? $rag->validasiCpmk($cpmk, $mk) : [],
                 'subcpmk' => $sub ? $rag->validasiSubCpmk($sub, $cpmk) : [],
@@ -78,6 +85,9 @@ class HasilController extends Controller
     {
         abort_unless($rag->adaHasil($nama), 404);
         $request->validate(['isi' => 'required|string']);
+        if (Run::aktif()->where('dry_run', false)->exists()) {
+            return back()->withInput()->withErrors(['isi' => 'Tunggu proses aktif selesai sebelum menyimpan revisi.']);
+        }
 
         if ($error = $rag->simpanTeks($nama, $request->isi)) {
             return back()->withInput()->withErrors(['isi' => $error]);
@@ -93,6 +103,34 @@ class HasilController extends Controller
         abort_unless(File::exists($path), 404);
 
         return response()->download($path);
+    }
+
+    public function review(Request $request, Rag $rag, ReviewHasil $review, string $nama)
+    {
+        abort_unless($rag->adaHasil($nama), 404);
+        $request->validate(['status' => 'required|in:revisi,direview,final', 'token' => 'required|string|size:64']);
+        if (Run::aktif()->where('dry_run', false)->exists()) {
+            return back()->withErrors(['review' => 'Tunggu proses aktif selesai sebelum menyetujui hasil.']);
+        }
+        if (! hash_equals($review->token($nama), $request->token)) {
+            return back()->withErrors(['review' => 'Isi atau sumber berubah sejak halaman dibuka. Muat ulang dan periksa versi terbaru.']);
+        }
+        if ($request->status === 'final' && ($peringatan = $review->peringatan($nama))) {
+            return back()->withErrors(['review' => 'Belum bisa final: '.implode(' ', $peringatan)]);
+        }
+        $review->tandai($nama, $request->status);
+
+        return redirect($this->urlKembali($rag, $nama))->with('sukses', 'Status review disimpan.');
+    }
+
+    public function perubahan(Rag $rag, ReviewHasil $review, string $nama)
+    {
+        abort_unless($rag->adaHasil($nama), 404);
+
+        return view('hasil.perubahan', [
+            'nama' => $nama, 'perubahan' => $review->perubahan($nama),
+            'kembali' => $this->urlKembali($rag, $nama),
+        ]);
     }
 
     private function urlKembali(Rag $rag, string $nama): string

@@ -49,8 +49,8 @@ class Sandbox
         File::ensureDirectoryExists("$tujuan/output");
 
         foreach (array_keys(config('rag.folder_dokumen')) as $folder) {
-            if (File::isDirectory($this->asli->base("dokumen/$folder"))) {
-                File::copyDirectory($this->asli->base("dokumen/$folder"), "$tujuan/dokumen/$folder");
+            if (File::isDirectory($this->asli->folderDokumen($folder))) {
+                File::copyDirectory($this->asli->folderDokumen($folder), "$tujuan/dokumen/$folder");
             }
         }
         if (File::isDirectory($this->asli->base('index'))) {

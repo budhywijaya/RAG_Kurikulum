@@ -5,10 +5,10 @@ Model : Gemini 3.8 Flash (generation) + Gemini Embedding 2 (retrieval)
 Alur  : index -> cpl -> pemetaan -> cpmk -> subcpmk -> rps
 
 Dua jenis dokumen:
-  dokumen/acuan/     Dokumen acuan tetap (SN-Dikti, KKNI, panduan OBE, profil lulusan,
-                     daftar MK). Dimasukkan UTUH ke prompt, karena konteks Gemini 1 juta token.
-  dokumen/rps_lama/  Dokumen yang banyak dan terus bertambah (RPS lama, kurikulum lama,
-                     contoh prodi lain). Dipecah jadi chunk dan diambil lewat RAG.
+  dokumen/landasan_kurikulum/   Regulasi, panduan OBE, profil lulusan, daftar MK.
+                               Dimasukkan UTUH ke prompt sebagai dasar penyusunan.
+  dokumen/referensi_pendukung/  RPS, kurikulum, dan contoh dokumen pembanding.
+                               Dipecah jadi chunk dan diambil lewat RAG.
 
 Setiap tahap menyimpan hasil ke output/ dalam dua format:
   *.json  dibaca tahap berikutnya. EDIT FILE INI untuk merevisi hasil sebelum lanjut.
@@ -55,8 +55,17 @@ from pydantic import BaseModel, Field
 # KONFIGURASI
 # ---------------------------------------------------------------
 BASE = Path(__file__).parent
-DIR_ACUAN = BASE / "dokumen" / "acuan"
-DIR_RAG = BASE / "dokumen" / "rps_lama"
+
+
+def folder_dokumen(nama: str, nama_lama: str) -> Path:
+    """Utamakan nama baru; instalasi lama tetap terbaca tanpa memindahkan isinya."""
+    baru = BASE / "dokumen" / nama
+    lama = BASE / "dokumen" / nama_lama
+    return lama if not baru.is_dir() and lama.is_dir() else baru
+
+
+DIR_ACUAN = folder_dokumen("landasan_kurikulum", "acuan")
+DIR_RAG = folder_dokumen("referensi_pendukung", "rps_lama")
 DIR_OUT = BASE / "output"
 DIR_INDEX = BASE / "index"
 DIR_EKSTRAK = DIR_OUT / "ekstraksi"
@@ -484,16 +493,16 @@ INSTRUKSI_SISTEM = """Anda adalah konsultan kurikulum pendidikan tinggi Indonesi
 Outcome-Based Education (OBE), SN-Dikti, dan KKNI.
 
 Aturan:
-1. Patuhi seluruh kaidah dalam DOKUMEN ACUAN di bawah. Jika ada pertentangan, DOKUMEN ACUAN menang.
+1. Patuhi seluruh kaidah dalam LANDASAN KURIKULUM di bawah. Jika ada pertentangan, LANDASAN KURIKULUM menang.
 2. Gunakan bahasa Indonesia akademik yang baku dan istilah resmi Dikti.
 3. Setiap rumusan capaian memakai SATU kata kerja operasional yang terukur (taksonomi Bloom revisi).
    Jangan memakai "memahami", "mengetahui", atau "menyadari".
 4. Jaga keselarasan: kode yang dirujuk harus benar-benar ada di data masukan.
 5. Jika informasi tidak cukup, tulis asumsi Anda di kolom alasan/catatan, jangan mengarang fakta.
 
-=== DOKUMEN ACUAN ===
+=== LANDASAN KURIKULUM ===
 {acuan}
-=== AKHIR DOKUMEN ACUAN ==="""
+=== AKHIR LANDASAN KURIKULUM ==="""
 
 
 def instruksi_sistem() -> str:
