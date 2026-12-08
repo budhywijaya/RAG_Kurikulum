@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAG Kurikulum OBE</title>
+<meta name="description" content="Program komputer untuk menyusun kurikulum berbasis Outcome-Based Education (CPL, pemetaan, CPMK, Sub-CPMK, RPS) dengan Retrieval-Augmented Generation, validasi otomatis, dan review oleh tim kurikulum.">
+<meta property="og:title" content="RAG Kurikulum OBE">
+<meta property="og:description" content="Penyusunan kurikulum OBE bertahap dengan bantuan AI, validasi keselarasan otomatis, dan review manusia.">
+<meta property="og:image" content="situs/gambar/01_beranda.png">
+<style>
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --ink: #1b2230; --muted: #5d6878; --line: #e1e5eb;
+  --brand: #1f5f9e; --brand-ink: #ffffff; --brand-soft: #e8f0f9; --ok: #1e7a46;
+  --radius: 12px; --maks: 1120px;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #11151c; --panel: #19202a; --ink: #e5e9ef; --muted: #9aa6b6; --line: #2a3340;
+    --brand: #6aa7e4; --brand-ink: #0d1218; --brand-soft: #1c2b3c; --ok: #5cc48a; }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--brand); }
+img { max-width: 100%; display: block; }
+code { font: 14px ui-monospace, Consolas, monospace; background: var(--brand-soft); padding: .1em .35em; border-radius: 4px; }
+.isi { max-width: var(--maks); margin: 0 auto; padding: 0 20px; }
+
+header.atas { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+header.atas .isi { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 60px; }
+.logo { font-weight: 700; color: var(--ink); text-decoration: none; }
+nav.menu { display: flex; gap: 18px; font-size: 15px; }
+nav.menu a { color: var(--muted); text-decoration: none; }
+nav.menu a:hover { color: var(--ink); }
+
+.hero { padding-top: 64px; padding-bottom: 40px; }
+.hero .label { display: inline-block; font-size: 13px; font-weight: 600; color: var(--brand); background: var(--brand-soft); padding: 4px 10px; border-radius: 99px; }
+.hero h1 { font-size: clamp(30px, 5vw, 48px); line-height: 1.15; margin: 16px 0 14px; letter-spacing: -.02em; max-width: 820px; }
+.hero p.lead { font-size: 18px; color: var(--muted); max-width: 720px; margin: 0 0 26px; }
+.tombol { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; padding: 11px 18px; border-radius: 10px; font-weight: 600; text-decoration: none; border: 1px solid var(--line); color: var(--ink); background: var(--panel); }
+.btn.utama { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+.bingkai { margin-top: 44px; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 12px 40px rgba(15, 30, 60, .12); background: var(--panel); }
+
+section { padding: 56px 0; }
+section h2 { font-size: clamp(24px, 3.4vw, 32px); margin: 0 0 10px; letter-spacing: -.01em; }
+section p.sub { color: var(--muted); margin: 0 0 28px; max-width: 760px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.kartu { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+.kartu h3 { font-size: 17px; margin: 0 0 6px; }
+.kartu p { margin: 0; color: var(--muted); font-size: 15px; }
+
+.alur { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; counter-reset: langkah; }
+.alur div { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--brand); border-radius: 10px; padding: 14px; }
+.alur b { display: block; margin-bottom: 4px; }
+.alur span { font-size: 14px; color: var(--muted); }
+.catatan { margin-top: 16px; padding: 16px 18px; border-radius: 10px; background: var(--brand-soft); font-size: 15px; }
+
+.galeri { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.galeri figure { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.galeri figcaption { padding: 12px 16px; font-size: 14px; color: var(--muted); border-top: 1px solid var(--line); }
+.galeri figcaption b { color: var(--ink); }
+
+.dua { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+pre { background: #0f1520; color: #d6dde8; padding: 16px; border-radius: 10px; overflow-x: auto; font: 13.5px/1.55 ui-monospace, Consolas, monospace; margin: 0; }
+ul.daftar { margin: 0; padding-left: 20px; }
+ul.daftar li { margin-bottom: 6px; }
+.tabel-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--brand-soft); font-size: 14px; }
+tr:last-child td { border-bottom: 0; }
+
+footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
+footer .isi { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+@media (max-width: 760px) {
+  nav.menu { display: none; }
+  .dua { grid-template-columns: 1fr; }
+  .galeri { grid-template-columns: 1fr; }
+  .hero { padding-top: 40px; }
+  .hero h1 { font-size: 28px; }
+}
+</style>
+</head>
+<body>
+
+<header class="atas"><div class="isi">
+  <a class="logo" href="#">RAG Kurikulum OBE</a>
+  <nav class="menu">
+    <a href="#fitur">Fitur</a><a href="#alur">Alur</a><a href="#tampilan">Tampilan</a>
+    <a href="#arsitektur">Arsitektur</a><a href="#instalasi">Instalasi</a>
+    <a href="https://github.com/budhywijaya/RAG_Kurikulum">GitHub</a>
+  </nav>
+</div></header>
+
+<main>
+<div class="isi hero">
+  <span class="label">Program Komputer · Versi 1.0</span>
+  <h1>Susun kurikulum OBE bertahap dengan bantuan AI, tetap diputuskan oleh tim kurikulum.</h1>
+  <p class="lead">RAG Kurikulum OBE membantu program studi merumuskan CPL, memetakan CPL ke mata kuliah, lalu menurunkan CPMK,
+    Sub-CPMK, dan RPS 16 minggu. Setiap hasil berpijak pada dokumen landasan prodi, divalidasi otomatis, dan direview
+    sebelum dipakai tahap berikutnya.</p>
+  <div class="tombol">
+    <a class="btn utama" href="https://github.com/budhywijaya/RAG_Kurikulum">Lihat kode sumber</a>
+    <a class="btn" href="#instalasi">Cara instalasi</a>
+    <a class="btn" href="docs/arsitektur-rag.html">Peta arsitektur</a>
+  </div>
+  <div class="bingkai"><img src="situs/gambar/01_beranda.png" width="1366" height="960" alt="Beranda aplikasi: kemajuan penyusunan CPL, pemetaan, CPMK, Sub-CPMK, dan RPS"></div>
+</div>
+
+<section id="fitur"><div class="isi">
+  <h2>Fitur utama</h2>
+  <p class="sub">Dirancang untuk pekerjaan kurikulum yang panjang dan berulang: puluhan mata kuliah, banyak dokumen acuan, dan kebutuhan keselarasan yang ketat.</p>
+  <div class="grid">
+    <div class="kartu"><h3>Penyusunan bertahap</h3><p>CPL → pemetaan CPL–MK → CPMK → Sub-CPMK → RPS. Setiap tahap membaca hasil tahap sebelumnya yang sudah direvisi.</p></div>
+    <div class="kartu"><h3>Retrieval-Augmented Generation</h3><p>Landasan kurikulum disertakan utuh; RPS dan kurikulum lama diambil selektif lewat indeks, dengan cadangan pencarian kata kunci.</p></div>
+    <div class="kartu"><h3>Validasi keselarasan OBE</h3><p>Kata kerja terukur, kode rujukan yang valid, CPL/CPMK tanpa turunan, bobot RPS 100%, UTS minggu 8 dan UAS minggu 16.</p></div>
+    <div class="kartu"><h3>Review oleh manusia</h3><p>Editor formulir dan JSON, status draf / perlu revisi / direview / final, pembanding perubahan, dan cadangan otomatis.</p></div>
+    <div class="kartu"><h3>Pemecah dokumen kurikulum</h3><p>Memindai PDF kurikulum, memilih halaman berkode PL/CPL/BK/MK/CPMK, lalu mengekstrak datanya secara terstruktur.</p></div>
+    <div class="kartu"><h3>Model cadangan berlapis</h3><p>Gemini → Groq → Qwen, berpindah otomatis saat server sibuk, kuota habis, atau batas token tercapai.</p></div>
+    <div class="kartu"><h3>Pemantauan token</h3><p>Setiap panggilan dicatat; bar pemakaian, batas per penyedia, dan grafik harian membantu mengendalikan biaya.</p></div>
+    <div class="kartu"><h3>Uji coba tanpa AI</h3><p>Mode dry-run menjalankan alur di salinan terpisah tanpa memanggil model, cocok untuk memeriksa prompt.</p></div>
+    <div class="kartu"><h3>Ekspor Word &amp; PDF</h3><p>CPL, matriks pemetaan, CPMK, Sub-CPMK, RPS, hingga dokumen kurikulum lengkap dalam format seragam.</p></div>
+  </div>
+</div></section>
+
+<section id="alur"><div class="isi">
+  <h2>Alur kerja</h2>
+  <p class="sub">Dari dokumen kurikulum lama sampai RPS siap pakai.</p>
+  <div class="alur">
+    <div><b>0 · Pemecah dokumen</b><span>Opsional: ambil PL, CPL, BK, MK, CPMK dari PDF</span></div>
+    <div><b>Index</b><span>Embedding Referensi Pendukung</span></div>
+    <div><b>1 · CPL</b><span>Dari profil lulusan</span></div>
+    <div><b>2 · Pemetaan</b><span>Matriks CPL × mata kuliah</span></div>
+    <div><b>3 · CPMK</b><span>Per mata kuliah</span></div>
+    <div><b>4 · Sub-CPMK</b><span>Beserta indikator penilaian</span></div>
+    <div><b>5 · RPS</b><span>16 minggu, bobot 100%</span></div>
+  </div>
+  <p class="catatan"><b>Di setiap tahap:</b> ambil konteks → tanya model dengan skema JSON → validasi dengan aturan OBE → simpan →
+    review dan revisi oleh tim kurikulum → tahap berikutnya → ekspor Word/PDF.</p>
+</div></section>
+
+<section id="tampilan"><div class="isi">
+  <h2>Tampilan aplikasi</h2>
+  <p class="sub">Tangkapan layar dari aplikasi web yang berjalan lokal.</p>
+  <div class="galeri">
+    <figure><img loading="lazy" src="situs/gambar/03_hasil_cpl.png" width="1366" height="960" alt="Hasil CPL per ranah dengan status review"><figcaption><b>Hasil CPL</b> · per ranah, lengkap dengan validasi dan status review</figcaption></figure>
+    <figure><img loading="lazy" src="situs/gambar/04_pemetaan.png" width="1366" height="960" alt="Matriks pemetaan CPL terhadap mata kuliah"><figcaption><b>Pemetaan CPL–MK</b> · matriks beban CPL tiap mata kuliah</figcaption></figure>
+    <figure><img loading="lazy" src="situs/gambar/06_rps.png" width="1366" height="960" alt="RPS mata kuliah Computer Vision"><figcaption><b>RPS per mata kuliah</b> · deskripsi, CPMK, rencana mingguan, ekspor Word/PDF</figcaption></figure>
+    <figure><img loading="lazy" src="situs/gambar/07_pemecah.png" width="1366" height="960" alt="Halaman pemecah dokumen kurikulum"><figcaption><b>Pemecah dokumen</b> · unggah PDF, pilih halaman, ekstrak, review</figcaption></figure>
+    <figure><img loading="lazy" src="situs/gambar/08_uji_coba.png" width="1366" height="960" alt="Halaman uji coba tanpa memanggil AI"><figcaption><b>Uji coba</b> · menjalankan alur tanpa memanggil model</figcaption></figure>
+    <figure><img loading="lazy" src="situs/gambar/09_token.png" width="1366" height="960" alt="Halaman pemakaian token"><figcaption><b>Pemakaian token</b> · kuota per penyedia dan grafik harian</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="arsitektur"><div class="isi">
+  <h2>Arsitektur</h2>
+  <p class="sub">Aplikasi web Laravel mengatur dokumen, hasil, review, dan ekspor. Worker antrean menjalankan mesin RAG Python di latar belakang.</p>
+  <div class="bingkai" style="margin-top:0"><img loading="lazy" src="situs/gambar/00_diagram_arsitektur.png" width="1240" height="760" alt="Diagram arsitektur: pengguna, aplikasi web Laravel, antrean, mesin RAG Python, penyedia LLM, penyimpanan berkas"></div>
+  <div class="tabel-wrap" style="margin-top:24px">
+    <table>
+      <tr><th>Bagian</th><th>Teknologi</th></tr>
+      <tr><td>Mesin RAG</td><td>Python 3 · google-genai · pydantic · numpy · pypdf · httpx</td></tr>
+      <tr><td>Aplikasi web</td><td>PHP 8 · Laravel 10 · SQLite · antrean database</td></tr>
+      <tr><td>Ekspor dokumen</td><td>PhpWord (Word) · dompdf (PDF)</td></tr>
+      <tr><td>Model bahasa</td><td>Gemini (utama + embedding) · Groq · Qwen (API kompatibel OpenAI)</td></tr>
+    </table>
+  </div>
+</div></section>
+
+<section id="instalasi"><div class="isi">
+  <h2>Instalasi singkat</h2>
+  <p class="sub">Butuh Python 3.10+, PHP 8.1+ dengan Composer, dan minimal satu API key (Gemini, Groq, atau Qwen). Mode uji coba berjalan tanpa API key.</p>
+  <div class="dua">
+<pre>git clone https://github.com/budhywijaya/RAG_Kurikulum.git
+cd RAG_Kurikulum
+python -m venv venv
+venv\Scripts\pip install -r requirements.txt
+
+cd web
+composer install
+copy .env.example .env
+php artisan key:generate
+type nul > database\database.sqlite
+php artisan migrate</pre>
+    <div class="kartu">
+      <h3>Menjalankan</h3>
+      <ul class="daftar">
+        <li>Klik dua kali <code>web\mulai.bat</code> (menyalakan server dan worker).</li>
+        <li>Buka <code>http://127.0.0.1:8000</code>.</li>
+        <li>Isi API key di menu <b>Pengaturan</b>, lalu klik <b>Uji koneksi &amp; muat model</b>.</li>
+        <li>Unggah dokumen di menu <b>Dokumen</b>, buat index, lalu jalankan tahap dari Beranda.</li>
+      </ul>
+      <p style="margin-top:12px">Panduan lengkap ada di <a href="https://github.com/budhywijaya/RAG_Kurikulum/blob/main/README.md">README</a>
+        dan <a href="https://github.com/budhywijaya/RAG_Kurikulum/blob/main/web/README.md">web/README</a>.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="isi">
+  <span>© 2026 <a href="https://github.com/budhywijaya">budhywijaya</a> · RAG Kurikulum OBE. Hak cipta dilindungi undang-undang.</span>
+  <span>Dipublikasikan pertama kali melalui halaman ini pada 8 Desember 2026.</span>
+</div></footer>
+
+</body>
+</html>
